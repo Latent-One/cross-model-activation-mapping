@@ -10,19 +10,19 @@ The goal is correct recipient answers. A map-specific result also has to beat sa
 
 ## Current evidence
 
-The initial 64-site cohort favored the paired map by four net answers over the best controls. Its 23-subject replication did not: the mean and one shuffle each scored one more net answer than the paired map. On 96 independent UNESCO sites, the paired map gained eight net answers over clean 1.7B, while a donor-sized mean edit gained the same eight. Paired and donor-sized mean edits differed on four sites, with two wins each.
+The initial 64-site cohort favored the paired map by four net answers over the best controls. Its 23-subject replication did not. On a later 96-site UNESCO cohort, the paired map and donor-sized mean each gained eight net answers over clean 1.7B. The estimator follow-up selected rank-8 truncated Procrustes on the previously seen development cohort, but on the new 96-site test it scored 60/96 versus 62/96 clean, tied the legacy map, and did not beat every control. The evidence still does not show a useful donor-specific map gain.
 
-The latest result supports testing an edit. It does not establish that the fitted donor-conditioned component improves over the average direction. The audit and proposed estimator experiment are in [`reports/2026-12-10-map-fit-audit.md`](reports/2026-12-10-map-fit-audit.md).
+The estimator comparison and its limitations are in [`reports/2026-12-10-map-fit-audit.md`](reports/2026-12-10-map-fit-audit.md). Raw successful and incomplete run reports are in `results/`.
 
 ## Repository layout
 
 - `reports/` contains the audit, experimental decision, and scope limits.
-- `results/` contains the three raw JSON Lines reports behind the latest conclusions.
-- `harness/` contains the next-run estimator comparison, its historical script dependency closure and manifests, and a hash-verifying fetcher for the LRE fact files.
+- `results/` contains raw JSON Lines reports, including the first stopped attempt and the completed estimator comparison.
+- `harness/` contains the estimator comparison, its historical script dependency closure and manifests, and a hash-verifying fetcher for the LRE fact files.
 
 Model checkpoints and activation-cache tensors are not included. The harness expects the pinned Hugging Face snapshots and the earlier frozen activation captures to be available locally on a CUDA machine.
 
-## Run the proposed experiment
+## Run the estimator harness
 
 The entry point is `harness/test_lre_residual_map_estimators.py`. It uses the adjacent historical helper modules and frozen inputs. Run from this directory with Python 3.12, PyTorch, Transformers, `safetensors`, and the cached Qwen3 model snapshots:
 
@@ -40,7 +40,7 @@ python harness/fetch_lre_data.py
 
 The script refuses to overwrite an output. It uses the previously reported 96-site UNESCO cohort for development, chooses the estimator there, and evaluates the frozen choice on a second deterministic 96-site cohort with disjoint site IDs and subjects. The cohorts can contain the same countries, so this is not a country-disjoint generalization test. The helper modules are copied unchanged from the local experiment harness because they verify frozen report and source hashes; the dependency closure is larger than the new experiment itself. Data terms and attribution are in [`DATA_SOURCES.md`](DATA_SOURCES.md).
 
-This is an experiment harness, not a completed run. No GPU run is represented as having occurred in this repository.
+The estimator comparison has been run once. Its report and outcome are in `results/lre_residual_map_estimators_run2.jsonl`; the incomplete first attempt is preserved as `results/lre_residual_map_estimators_run1_incomplete.jsonl`. The clean run did not meet the success rule, so do not treat it as evidence that the donor-specific map improves the recipient.
 
 ## Provenance
 

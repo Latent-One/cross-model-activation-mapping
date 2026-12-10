@@ -2,15 +2,15 @@
 
 **Date:** 2026-12-10
 
-**Status:** Historical results audited; proposed estimator experiment prepared but not run.
+**Status:** Historical results audited; estimator comparison completed once; donor-specific gain not demonstrated.
 
 **Primary question:** Does an 8B-conditioned map improve 1.7B answer correctness beyond controls?
 
 ## Executive finding
 
-The latest run raised Qwen3-1.7B-Base from 60/96 correct to 68/96 with the paired map. A mean-direction edit, with the per-question dose taken from the map, also reached 68/96. The two edits had two wins and two losses against each other. The run therefore shows that these activation edits can help this cohort; it does not show that the 8B-conditioned direction is better than a shared average direction.
+An earlier 96-site run raised Qwen3-1.7B-Base from 60/96 correct to 68/96 with the paired map; a donor-sized mean edit also scored 68/96. The estimator follow-up selected rank-8 Procrustes on the previously seen development cohort, but the frozen estimator scored 60/96 on a new 96-site cohort versus 62/96 clean and 60/96 for the legacy map. The follow-up does not show a useful accuracy gain or an advantage over the legacy donor map.
 
-The most concrete fitting weakness is that thirteen training pairs constrain at most twelve centered directions, while the implementation constructs a 4,096-by-2,048 Procrustes map from all 2,048 singular-vector pairs. Its output therefore uses directions that the fit examples cannot identify. The proposed follow-up compares that map with a truncation to observed directions and regularized regression, selecting on the already-seen 96 sites and testing once on a new subject-disjoint 96-site cohort.
+The most concrete fitting weakness remains that thirteen training pairs constrain at most twelve centered directions, while the legacy implementation constructs a 4,096-by-2,048 Procrustes map from all 2,048 singular-vector pairs. The completed follow-up compared that map with truncated and regularized estimators. Rank restriction did not improve held-out correctness over the legacy map on this cohort.
 
 ## Basic facts and requirements
 
@@ -73,7 +73,7 @@ The fitting facts were selected from previously examined 1.7B misses that the mo
 
 Hazy Research aligns native subject-token factual keys from the two models and tests cross-subject swaps. This project instead maps an 8B final-prompt-token vector to a 1.7B activation **change** derived from a successful rewrite, then adds the result to a same-question 1.7B activation. Those are different target variables and interventions. The Hazy results motivate the comparison, but their transfer percentages cannot be used as a benchmark for these runs. See [Plato’s Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key).
 
-## Next experiment: compare estimators on a fresh cohort
+## Estimator comparison: protocol and completed result
 
 ### Hypothesis
 
@@ -108,9 +108,31 @@ All candidate edits are rescaled per question to the legacy map’s predicted ed
 
 The test remains one 96-site cohort, so even a positive result needs another independent replication before a broad claim.
 
-### Why this is the next experiment
+### Why this experiment was selected
 
 It changes the estimator while holding the unusual target definition and fit examples fixed. That makes it a clean diagnostic of the dense, underdetermined Procrustes fit. The fixed-template target remains an explicit limitation and should be the next target-construction study if estimator changes do not produce a controlled gain.
+
+### Measured outcome
+
+The corrected run first replayed all 42 frozen fit and alternate-prompt cases; both direct and alternate answer lists matched the frozen answers. It selected `truncated_procrustes_r8` on the previously seen development set.
+
+| Held-out arm | Correct / 96 | Rescued | Lost | Net vs clean |
+|---|---:|---:|---:|---:|
+| Clean 1.7B | 62 | — | — | — |
+| Same-dose shared mean | 59 | 6 | 9 | −3 |
+| Legacy full Procrustes | 60 | 5 | 7 | −2 |
+| Selected rank-8 Procrustes | 60 | 5 | 7 | −2 |
+| Shuffled-pair map, seed 101 | 58 | 6 | 10 | −4 |
+
+The selected map beat the shared mean by one net answer (2 wins, 1 loss) and the shuffle by two (4 wins, 2 losses). It tied the legacy map in total accuracy, with 2 wins and 2 losses in their direct comparison. It ended two answers below clean 1.7B. Thus the predeclared `selected_beats_all_controls` condition was false: the map neither improved clean accuracy nor beat the legacy map.
+
+On development, clean 1.7B scored 60/96; rank-8 scored 70/96 and beat its same-dose mean by 2 net answers. That development advantage did not carry to test. This measured gap is consistent with selection overfitting, but one test cohort cannot establish why it happened. Rank 12 was measured for the 13-row centered fit; restricting the estimator to rank 8 did not produce an answer-accuracy gain over the legacy map on this test.
+
+The first attempt stopped at replay: direct prompts matched but one alternate-prompt answer did not. Its harness replayed only the 13 selected rows, while the frozen baseline recorded the full 42-row cohort. The initial report saved only mismatch indices, not the changed output, so batch-shape effects are a likely explanation rather than a proven one. The harness was corrected to replay the original full cohorts and log expected and actual mismatches. The completed run passed that replay gate. Both raw records are retained as `results/lre_residual_map_estimators_run1_incomplete.jsonl` and `results/lre_residual_map_estimators_run2.jsonl`.
+
+### Updated next step
+
+Do not keep searching ranks on this test set. The fixed 13 targets all come from one successful wording rewrite, and the paired estimator did not beat the legacy map. Next isolate target construction: keep the facts, model pair, block, evaluation cohort, and scoring fixed, but collect recipient residual targets from several independently successful paraphrase templates. Compare template-specific and averaged targets against the existing target, using development only to choose and a new untouched cohort for the final decision. This tests whether the fit learned a reusable donor-to-recipient relationship or mainly the one rewrite’s wording/context shift. A new test cohort will be needed; the current 96-site test is now used and must not be retuned on.
 
 ## Musk-algorithm review
 
@@ -127,4 +149,4 @@ It changes the estimator while holding the unusual target definition and fit exa
 - Baulab, [Linear Relational Embeddings](https://lre.baulab.info/), public relation benchmark source.
 - UNESCO, [World Heritage dataset](https://data.unesco.org/explore/dataset/whc001/), source for the frozen site snapshot.
 
-The rank explanation above is mathematical interpretation of the saved fit shapes and code. The cause of the held-out performance remains unknown until the proposed comparison is run.
+The rank explanation above is mathematical interpretation of the saved fit shapes and code. The held-out result is measured; the reason it failed to beat the legacy map remains unknown.
