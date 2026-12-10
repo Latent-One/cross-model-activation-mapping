@@ -194,17 +194,26 @@ def main():
         write("donor", development=donor_rows[:len(development)], test=donor_rows[len(development):])
 
         model, tokenizer = load_model(specs["small"])
-        direct, y = run_final(model, tokenizer, batches(tokenizer, fit_prompts), capture=True)
-        alternate, y_good = run_final(model, tokenizer, batches(tokenizer, para_prompts), capture=True)
-        direct_reference = [selection["direct"][i] for i in fit_ids]
-        paraphrase_reference = [selection["paraphrases"][i] for i in para_ids]
-        direct_drift = check_replay(direct_reference, direct)
-        paraphrase_drift = check_replay(paraphrase_reference, alternate)
-        write("fit_replay", direct_drift=direct_drift, paraphrase_drift=paraphrase_drift)
+        # Replay the complete 42-row cohorts using the original batch partition.
+        # Running only the 13 selected rows changes batch shapes and can shift a
+        # near-tied greedy token even when prompts, weights, and decoding match.
+        direct, y_all = run_final(model, tokenizer, batches(tokenizer, fitting), capture=True)
+        alternate, y_good_all = run_final(model, tokenizer, batches(tokenizer, paraphrases), capture=True)
+        direct_drift = check_replay(selection["direct"], direct)
+        paraphrase_drift = check_replay(selection["paraphrases"], alternate)
+        def drift_rows(reference, actual, facts, indices):
+            return [dict(index=i, subject=facts[i].subject, prompt=facts[i].prompt,
+                         expected=reference[i], actual=actual[i])
+                    for i in indices]
+        write("fit_replay", direct_drift=direct_drift, paraphrase_drift=paraphrase_drift,
+              direct_mismatches=drift_rows(selection["direct"], direct, fitting, direct_drift),
+              paraphrase_mismatches=drift_rows(selection["paraphrases"], alternate, paraphrases, paraphrase_drift))
         if direct_drift or paraphrase_drift:
             write("decision", reason="frozen_fit_answers_changed")
             print("Stopped: one or more frozen fitting answers changed.", flush=True)
             return
+        y = y_all[fit_ids]
+        y_good = y_good_all[para_ids]
         deltas = y_good - y
         x_eval = torch.cat((x_dev, x_test))
         predictions, fit_stats = fit_estimators(donor_fit, deltas, x_eval)
