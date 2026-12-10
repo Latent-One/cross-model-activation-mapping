@@ -38,9 +38,35 @@ First fetch and verify the LRE source files:
 python harness/fetch_lre_data.py
 ```
 
+The live LRE file endpoint has since changed `country_language.json` relative to the pinned report hash, so the fetcher currently stops at that mismatch. For this run, the previously cached 26-file dataset was checked against every manifest hash and used for the plan-only check. Keep the raw dataset out of the repository; the helper refuses mismatched content rather than silently using it.
+
 The script refuses to overwrite an output. It uses the previously reported 96-site UNESCO cohort for development, chooses the estimator there, and evaluates the frozen choice on a second deterministic 96-site cohort with disjoint site IDs and subjects. The cohorts can contain the same countries, so this is not a country-disjoint generalization test. The helper modules are copied unchanged from the local experiment harness because they verify frozen report and source hashes; the dependency closure is larger than the new experiment itself. Data terms and attribution are in [`DATA_SOURCES.md`](DATA_SOURCES.md).
 
 The estimator comparison has been run once. Its report and outcome are in `results/lre_residual_map_estimators_run2.jsonl`; the incomplete first attempt is preserved as `results/lre_residual_map_estimators_run1_incomplete.jsonl`. The clean run did not meet the success rule, so do not treat it as evidence that the donor-specific map improves the recipient.
+
+## Next experiment: vary the fitted residual target wording
+
+The current 13 fit targets all use one alternate wording (`"{} is in the country of"`). The next harness tests whether that single wording makes the learned target map brittle. It compares the single-rewrite target with a target averaging the single rewrite and up to three fixed wordings, using only variants for which the 1.7B answer is correct. Both maps use the same eligible fit subjects and the same full Procrustes estimator. Every evaluated map and control is dose-matched to the single-rewrite map.
+
+The new templates, eligibility floor (eight of the thirteen frozen fit subjects), and test cohort are fixed before the run. The 192 previously seen UNESCO sites are development data; a deterministic new set of 96 sites is reserved for the final test, disjoint by UNESCO site ID and normalized subject. Countries may overlap. The test decision requires positive net gain over clean 1.7B and positive paired wins over the single-rewrite map, the multi-target mean, and each of three shuffled maps. This is an exploratory target-robustness test, not proof of broad transfer.
+
+Run from this repository with the same local activation cache used for earlier map experiments:
+
+```bash
+python harness/test_lre_residual_map_target_variants.py \
+  --cache-dir /path/to/local/platos_key_capped_fit_captures \
+  --plan-only
+```
+
+After reviewing the CPU-only cohort and frozen-input check, run the model experiment with a new output path:
+
+```bash
+python harness/test_lre_residual_map_target_variants.py \
+  --cache-dir /path/to/local/platos_key_capped_fit_captures \
+  --output results/lre_residual_map_target_variants_run1.jsonl
+```
+
+Protocol and interpretation limits are recorded in [`reports/2026-12-10-residual-target-wording-experiment.md`](reports/2026-12-10-residual-target-wording-experiment.md). The harness was checked for syntax and with `--plan-only`; the model experiment has not been run.
 
 ## Provenance
 

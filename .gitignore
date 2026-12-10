@@ -1,3 +1,4 @@
 __pycache__/
 *.py[cod]
+harness/lre-factual-*/
 results/lre_residual_map_estimators.jsonl
