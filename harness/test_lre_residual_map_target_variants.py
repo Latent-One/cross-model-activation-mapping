@@ -19,6 +19,7 @@ from test_lre_residual_map import BLOCK, DIRECTORY, RELATION, Fact, load_model, 
 from test_lre_residual_map_replication import (
     REPORT_SHA256, check_replay, prepare_replication, read_frozen,
 )
+from test_platos_key_lre_capped_fit import fit_family
 from test_platos_key_lre_followup import DATA
 from test_platos_key_lre_rescue_strength import net_outcome
 

@@ -38,7 +38,9 @@ The decision is deliberately strict and exploratory. A pass would support this t
 
 ## Status and provenance
 
-The harness passed Python syntax compilation and the CPU-only `--plan-only` check. The check verified the frozen 13 fit facts, three fixed templates, a 192-site development set, a fresh 96-site test set, and zero site-ID overlap. No model weights were loaded and no intervention was run while preparing this protocol.
+Before the model run, the harness passed Python syntax compilation and the CPU-only `--plan-only` check. The check verified the frozen 13 fit facts, three fixed templates, a 192-site development set, a fresh 96-site test set, and zero site-ID overlap. The first end-to-end attempt then loaded both models, replayed the fit, and found 12 eligible fit facts. It stopped before fitting or evaluating the map because the script omitted the `fit_family` import (`NameError`). The incomplete log is preserved at `results/lre_residual_map_target_variants_run1_incomplete.jsonl`; it contains no held-out scoring and supports no outcome claim.
+
+The missing import is now fixed. Syntax, frozen-input checks, cohort generation, and repository hash checks are being rerun on the corrected source. The single prepared retry uses a distinct `run2` output and stops on the first error or frozen-answer mismatch; it must not overwrite run1 evidence.
 
 The public LRE data endpoint returned a `country_language.json` file whose hash differs from the frozen manifest, so its fetcher stopped as designed. For this check, the already-cached local dataset was validated file by file against all 26 expected hashes before staging ignored local inputs in the repository checkout. The dataset files are excluded from the commit.
 

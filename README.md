@@ -63,10 +63,10 @@ After reviewing the CPU-only cohort and frozen-input check, run the model experi
 ```bash
 python harness/test_lre_residual_map_target_variants.py \
   --cache-dir /path/to/local/platos_key_capped_fit_captures \
-  --output results/lre_residual_map_target_variants_run1.jsonl
+  --output results/lre_residual_map_target_variants_run2.jsonl
 ```
 
-Protocol and interpretation limits are recorded in [`reports/2026-12-10-residual-target-wording-experiment.md`](reports/2026-12-10-residual-target-wording-experiment.md). The harness was checked for syntax and with `--plan-only`; the model experiment has not been run.
+The first model attempt stopped after fitting the recipient targets because the harness omitted its `fit_family` import; its partial log is preserved in `results/lre_residual_map_target_variants_run1_incomplete.jsonl`. It contains no held-out scoring or experimental outcome. The import is fixed in the current harness. Protocol, status, and interpretation limits are recorded in [`reports/2026-12-10-residual-target-wording-experiment.md`](reports/2026-12-10-residual-target-wording-experiment.md).
 
 ## Provenance
 
