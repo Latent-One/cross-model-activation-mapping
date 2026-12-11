@@ -38,10 +38,22 @@ The decision is deliberately strict and exploratory. A pass would support this t
 
 ## Status and provenance
 
-Before the model run, the harness passed Python syntax compilation and the CPU-only `--plan-only` check. The check verified the frozen 13 fit facts, three fixed templates, a 192-site development set, a fresh 96-site test set, and zero site-ID overlap. The first end-to-end attempt then loaded both models, replayed the fit, and found 12 eligible fit facts. It stopped before fitting or evaluating the map because the script omitted the `fit_family` import (`NameError`). The incomplete log is preserved at `results/lre_residual_map_target_variants_run1_incomplete.jsonl`; it contains no held-out scoring and supports no outcome claim.
+The harness passed Python syntax compilation and the CPU-only `--plan-only` check. The check verified the frozen 13 fit facts, three fixed templates, a 192-site development set, a fresh 96-site test set, and zero site-ID overlap. The first end-to-end attempt found 12 eligible fit facts, then stopped before fitting because the script omitted its `fit_family` import. That incomplete log is preserved at `results/lre_residual_map_target_variants_run1_incomplete.jsonl` and supports no outcome claim.
 
-The missing import is now fixed. Syntax, frozen-input checks, cohort generation, and repository hash checks are being rerun on the corrected source. The single prepared retry uses a distinct `run2` output and stops on the first error or frozen-answer mismatch; it must not overwrite run1 evidence.
+The import was fixed, the frozen-input and cohort checks passed again, and the completed run used the exact corrected script version recorded by its hash. Its raw output is preserved at `results/lre_residual_map_target_variants_run2.jsonl`.
+
+### Measured outcome
+
+- Final test clean recipient: 66/96 correct; 30 misses and 66 already-correct answers.
+- Single-rewrite map: 6 rescues, 6 losses, net 0.
+- Multi-wording map: 9 rescues, 2 losses, net +7 over clean. Against the single-rewrite map it had 7 paired wins and 0 losses.
+- Multi-wording shared-mean control: also net +7; multi map versus its mean was 2 wins and 2 losses, a tie.
+- Multi-wording shuffled controls: seed 101 net +5, seed 211 net +10, seed 307 net +9. The multi map lost to seeds 211 and 307 in paired comparisons (0 wins vs 3 losses, and 0 wins vs 2 losses).
+- The donor was correct on 15 of the recipient's clean misses; the multi map rescued 5 of these, matching its mean control and trailing two shuffled controls, which each rescued 7.
+- Twelve of the thirteen fit facts were eligible. The three new templates were answered correctly on 3, 12, and 9 selected facts respectively.
+
+The multi-wording target improved over the single-rewrite map on this one fresh cohort, but it did **not** pass the predeclared donor-specific success rule: it tied the mean and lost to two shuffled maps. The observed gain therefore does not show that the learned donor-to-recipient pairings contributed useful information. The study remains limited to 12 fit rows, one 96-site test cohort, and one relation/prompt family; no confidence interval or independent replication was run.
 
 The public LRE data endpoint returned a `country_language.json` file whose hash differs from the frozen manifest, so its fetcher stopped as designed. For this check, the already-cached local dataset was validated file by file against all 26 expected hashes before staging ignored local inputs in the repository checkout. The dataset files are excluded from the commit.
 
-The new run report will be written separately as `results/lre_residual_map_target_variants_run1.jsonl`; do not replace or edit earlier raw reports. Inputs are pinned by SHA-256 in the harness, and the report records its own script hash.
+Inputs are pinned by SHA-256 in the harness, and the completed report records its own script hash. Keep the incomplete run1 and completed run2 files as separate records.

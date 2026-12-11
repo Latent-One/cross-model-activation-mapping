@@ -10,7 +10,7 @@ The goal is correct recipient answers. A map-specific result also has to beat sa
 
 ## Current evidence
 
-The initial 64-site cohort favored the paired map by four net answers over the best controls. Its 23-subject replication did not. On a later 96-site UNESCO cohort, the paired map and donor-sized mean each gained eight net answers over clean 1.7B. The estimator follow-up selected rank-8 truncated Procrustes on the previously seen development cohort, but on the new 96-site test it scored 60/96 versus 62/96 clean, tied the legacy map, and did not beat every control. The evidence still does not show a useful donor-specific map gain.
+The initial 64-site cohort favored the paired map by four net answers over the best controls. Its 23-subject replication did not. A later estimator follow-up selected rank-8 truncated Procrustes on development, but scored 60/96 on the new test versus 62/96 clean. Most recently, a multi-wording target scored net +7 on a fresh 96-site test and beat the single-rewrite map, but tied the shared-mean control and lost to two shuffled maps. The evidence still does not show a useful donor-specific map gain.
 
 The estimator comparison and its limitations are in [`reports/2026-12-10-map-fit-audit.md`](reports/2026-12-10-map-fit-audit.md). Raw successful and incomplete run reports are in `results/`.
 
@@ -44,29 +44,15 @@ The script refuses to overwrite an output. It uses the previously reported 96-si
 
 The estimator comparison has been run once. Its report and outcome are in `results/lre_residual_map_estimators_run2.jsonl`; the incomplete first attempt is preserved as `results/lre_residual_map_estimators_run1_incomplete.jsonl`. The clean run did not meet the success rule, so do not treat it as evidence that the donor-specific map improves the recipient.
 
-## Next experiment: vary the fitted residual target wording
+## Residual target wording experiment
 
 The current 13 fit targets all use one alternate wording (`"{} is in the country of"`). The next harness tests whether that single wording makes the learned target map brittle. It compares the single-rewrite target with a target averaging the single rewrite and up to three fixed wordings, using only variants for which the 1.7B answer is correct. Both maps use the same eligible fit subjects and the same full Procrustes estimator. Every evaluated map and control is dose-matched to the single-rewrite map.
 
-The new templates, eligibility floor (eight of the thirteen frozen fit subjects), and test cohort are fixed before the run. The 192 previously seen UNESCO sites are development data; a deterministic new set of 96 sites is reserved for the final test, disjoint by UNESCO site ID and normalized subject. Countries may overlap. The test decision requires positive net gain over clean 1.7B and positive paired wins over the single-rewrite map, the multi-target mean, and each of three shuffled maps. This is an exploratory target-robustness test, not proof of broad transfer.
+The new templates, eligibility floor (eight of the thirteen frozen fit subjects), and test cohort were fixed before the run. The 192 previously seen UNESCO sites were development data; the final 96-site set was disjoint by UNESCO site ID and normalized subject. Countries may overlap. The success rule required positive net gain over clean 1.7B and positive paired wins over the single-rewrite map, the multi-target mean, and each of three shuffled maps.
 
-Run from this repository with the same local activation cache used for earlier map experiments:
+On the fresh test, clean 1.7B scored 66/96. The single-rewrite map had net 0 (6 rescues, 6 losses); the multi-wording map had net +7 (9 rescues, 2 losses) and beat the single-rewrite map in 7 paired cases with no losses. But it tied its mean control (2 wins, 2 losses) and lost to shuffled seeds 211 and 307, which scored net +10 and +9 over clean. The donor was correct on 15 recipient misses; the multi map rescued 5, matching the mean and trailing those two shuffled maps. The result does not establish useful donor-specific mapping.
 
-```bash
-python harness/test_lre_residual_map_target_variants.py \
-  --cache-dir /path/to/local/platos_key_capped_fit_captures \
-  --plan-only
-```
-
-After reviewing the CPU-only cohort and frozen-input check, run the model experiment with a new output path:
-
-```bash
-python harness/test_lre_residual_map_target_variants.py \
-  --cache-dir /path/to/local/platos_key_capped_fit_captures \
-  --output results/lre_residual_map_target_variants_run2.jsonl
-```
-
-The first model attempt stopped after fitting the recipient targets because the harness omitted its `fit_family` import; its partial log is preserved in `results/lre_residual_map_target_variants_run1_incomplete.jsonl`. It contains no held-out scoring or experimental outcome. The import is fixed in the current harness. Protocol, status, and interpretation limits are recorded in [`reports/2026-12-10-residual-target-wording-experiment.md`](reports/2026-12-10-residual-target-wording-experiment.md).
+All 12 eligible fit rows, per-template coverage, the incomplete first attempt, and full held-out per-prompt outputs are preserved in `results/lre_residual_map_target_variants_run1_incomplete.jsonl` and `results/lre_residual_map_target_variants_run2.jsonl`. Protocol and interpretation limits are in [`reports/2026-12-10-residual-target-wording-experiment.md`](reports/2026-12-10-residual-target-wording-experiment.md).
 
 ## Provenance
 
