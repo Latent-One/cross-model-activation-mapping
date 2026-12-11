@@ -100,7 +100,7 @@ These are logged stage times from one run. Moving or loading model weights domin
 Run from the existing project environment with the prior manifests, model snapshots, and LRE files available. The runner creates a new report exclusively. For an intentional repeat, pass a fresh `--output` path.
 
 ```bash
-cd /home/harsh4786/diffing-toolkit/.venv
+cd /path/to/diffing-toolkit/.venv
 ./bin/python test_lre_residual_map.py --output lre_residual_map_repeat.jsonl
 ```
 

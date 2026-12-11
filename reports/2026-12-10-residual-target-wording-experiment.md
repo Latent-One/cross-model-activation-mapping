@@ -1,59 +1,66 @@
-# Residual target wording experiment
+# does the training wording make the fix brittle?
 
-## Question
+## the question
 
-Does fitting the 8B-to-1.7B map to a residual averaged across several answerable prompt wordings improve held-out country recall over fitting to one rewrite wording?
+every training fix so far came from one rewording of each question. we asked whether a fix trained on the average of several wordings helps Qwen3-1.7B-Base answer country questions it has never seen, more than the fix trained on one wording.
 
-This isolates a target-construction choice after the latest map-estimator comparison failed its held-out gate. In that comparison, rank-8 truncated Procrustes was selected using a previously seen 96-site development cohort, then scored 60/96 on the fresh test while clean 1.7B scored 62/96. The single-rewrite target was built from one alternate prompt wording for each of 13 fit facts. Wording dependence is therefore an open hypothesis, not an established cause of the miss.
+we tested this because the previous step failed on fresh questions. there, we compared several ways of fitting the map on 96 sites we had already seen, and the selection rule picked a rank-8 Procrustes map. on 96 fresh sites it scored 60, while the 1.7B alone scored 62. one wording per training question is a possible reason, and nothing had tested it yet.
 
-## Frozen setup
+## what stayed fixed
 
-- Donor: Qwen3-8B-Base, block 11 output at the final prompt token, 4,096 values.
-- Recipient: Qwen3-1.7B-Base, block 11 output at the final prompt token, 2,048 values.
-- Fit facts: the same 13 previously selected `landmark_in_country` facts and their frozen donor vectors.
-- Baseline recipient activation: the original prompt `What country is {subject} in? It is in`.
-- Existing single-rewrite target: recipient activation after `'{subject} is in the country of'` minus the baseline activation.
-- New prompt wordings, fixed before the run:
+- **Qwen3-8B-Base:** its hidden state after block 11 at the prompt's last token, 4,096 numbers.
+- **Qwen3-1.7B-Base:** its hidden state at the same place, 2,048 numbers.
+- **training questions:** the same 13 `landmark_in_country` facts as before, with their saved 8B hidden states.
+- **the question prompt:** `What country is {subject} in? It is in`.
+- **the old training fix:** the 1.7B's hidden state on `'{subject} is in the country of'`, minus its hidden state on the question prompt.
+- **three new wordings, chosen before the run:**
   1. `The country containing {subject} is`
   2. `{subject} is located in the country of`
   3. `Which country is home to {subject}? The answer is`
 
-All 42 original fit prompts are replayed in their original batches before fitting, and every new wording is also evaluated with that 42-row batch layout. The script records replay mismatches and stops if any original direct or rewrite answer differs from the frozen run. This protects the fit from the batch-shape drift seen in earlier iterations.
+before fitting, the script replays all 42 original training prompts in their original batches, and it runs every new wording in that same 42-row batch layout. if any original answer differs from the saved run, it records the mismatch and stops. earlier runs showed that a different batch layout can change answers, and this check guards against that.
 
-## Target construction and comparison
+## how the new fixes are built
 
-For each of the 13 fit facts, keep a new wording only when the recipient's generated answer matches the fact's accepted country answer. The multi-wording residual target is the arithmetic mean of the old rewrite residual and each correct new-wording residual for that fact. Require at least 8 fit facts with one or more correct new wordings; otherwise stop without fitting or testing.
+for each of the 13 training questions, a new wording is kept only when the 1.7B answers it with the right country. the new training fix is the average of the old fix and the fix from each kept wording. if fewer than 8 training questions keep at least one new wording, the script stops before fitting or testing.
 
-Fit the same full Procrustes estimator twice, using the same donor rows and the same common set of eligible facts: once with the single-rewrite residual targets, and once with the multi-wording residual targets. This makes the target definition the planned difference between maps. The single-rewrite comparison map is refit on the common eligible subset, so its fit-row count may be less than 13.
+we fit the same full Procrustes map twice, on the same 8B hidden states and the same set of eligible questions: once to the old one-wording fixes, and once to the new averaged fixes. the wording of the training fix is then the only planned difference between the two maps. the one-wording map is refit on the eligible questions only, so it can use fewer than 13.
 
-Compare both maps with the corresponding shared-mean residual and three shuffled-pair maps (seeds 101, 211, 307). Rescale all evaluation edits to the single-rewrite map's per-prompt predicted norm. The amplitude is therefore held approximately constant; the experiment compares the mapped direction and its consequences, not larger versus smaller edits. The report also records post-bfloat16 delivered norms.
+each map is compared with its own single fix (the average of its training fixes, used on every question) and with three maps fit on shuffled pairs (seeds 101, 211 and 307). every fix is scaled to the size the one-wording map predicts for that prompt, so all of them push about equally hard and the comparison is about direction. the run also records the size each fix actually had after rounding to bf16.
 
-## Data splits and decision rule
+## data and the rule for success
 
-- Development: the 96 UNESCO sites from the donor-contribution run and the 96 from the completed estimator run. They are used for descriptive reporting only; the three templates and final test cohort are not selected using their outcomes.
-- Final test: 96 deterministically selected UNESCO sites, disjoint from the previous cohorts by UNESCO site ID and normalized subject. Planning check found 59 represented countries. Country-level disjointness is not required, so countries can recur across splits.
-- Success requires the multi-wording map to have positive net rescues minus losses over clean 1.7B, and to beat the single-rewrite map, its own mean, and each of its three shuffled maps in paired wins-minus-losses on the fresh test.
+- **development:** the 96 sites from the donor-contribution run and the 96 from the estimator run. we report them for description only. the new wordings and the test sites were chosen without looking at these results.
+- **test:** 96 new UNESCO sites, chosen by a fixed rule, sharing no site ID or normalized subject with earlier sets. the planning check counted 59 countries. countries can repeat across sets.
 
-The decision is deliberately strict and exploratory. A pass would support this target construction on this held-out cohort; it would not establish broad model compatibility or generalize beyond this relation and prompt family. A fail is still informative: it means this predeclared multi-wording target did not pass the held-out criterion under the frozen setup.
+a **rescue** is a site the 1.7B gets wrong alone and right with the fix, and a **loss** is the reverse. the new map passes only if, on the test sites, its rescues minus losses are above zero, and it beats the one-wording map, its own single fix and each of the three shuffled maps on paired wins minus losses.
 
-## Status and provenance
+the rule is strict on purpose, and the study is exploratory. a pass would support this way of building the fix on these test sites. it wouldn't show that the two models are broadly compatible, or say anything beyond this relation and prompt. a fail still tells us that this averaged fix, fixed in advance, didn't pass on fresh sites.
 
-The harness passed Python syntax compilation and the CPU-only `--plan-only` check. The check verified the frozen 13 fit facts, three fixed templates, a 192-site development set, a fresh 96-site test set, and zero site-ID overlap. The first end-to-end attempt found 12 eligible fit facts, then stopped before fitting because the script omitted its `fit_family` import. That incomplete log is preserved at `results/lre_residual_map_target_variants_run1_incomplete.jsonl` and supports no outcome claim.
+## how the run went
 
-The import was fixed, the frozen-input and cohort checks passed again, and the completed run used the exact corrected script version recorded by its hash. Its raw output is preserved at `results/lre_residual_map_target_variants_run2.jsonl`.
+the script passed a Python syntax check and the CPU-only `--plan-only` check. that check confirmed the 13 saved training questions, the three wordings, 192 development sites, 96 test sites and no shared site IDs.
 
-### Measured outcome
+the first full attempt found 12 eligible training questions, then stopped before fitting because the script was missing its `fit_family` import. that log is kept as `results/lre_residual_map_target_variants_run1_incomplete.jsonl`, and it supports no result.
 
-- Final test clean recipient: 66/96 correct; 30 misses and 66 already-correct answers.
-- Single-rewrite map: 6 rescues, 6 losses, net 0.
-- Multi-wording map: 9 rescues, 2 losses, net +7 over clean. Against the single-rewrite map it had 7 paired wins and 0 losses.
-- Multi-wording shared-mean control: also net +7; multi map versus its mean was 2 wins and 2 losses, a tie.
-- Multi-wording shuffled controls: seed 101 net +5, seed 211 net +10, seed 307 net +9. The multi map lost to seeds 211 and 307 in paired comparisons (0 wins vs 3 losses, and 0 wins vs 2 losses).
-- The donor was correct on 15 of the recipient's clean misses; the multi map rescued 5 of these, matching its mean control and trailing two shuffled controls, which each rescued 7.
-- Twelve of the thirteen fit facts were eligible. The three new templates were answered correctly on 3, 12, and 9 selected facts respectively.
+after fixing the import, the input and cohort checks passed again, and the completed run recorded the hash of the exact script it used. its output is `results/lre_residual_map_target_variants_run2.jsonl`.
 
-The multi-wording target improved over the single-rewrite map on this one fresh cohort, but it did **not** pass the predeclared donor-specific success rule: it tied the mean and lost to two shuffled maps. The observed gain therefore does not show that the learned donor-to-recipient pairings contributed useful information. The study remains limited to 12 fit rows, one 96-site test cohort, and one relation/prompt family; no confidence interval or independent replication was run.
+## what we measured on the 96 test sites
 
-The public LRE data endpoint returned a `country_language.json` file whose hash differs from the frozen manifest, so its fetcher stopped as designed. For this check, the already-cached local dataset was validated file by file against all 26 expected hashes before staging ignored local inputs in the repository checkout. The dataset files are excluded from the commit.
+- the 1.7B alone got 66 right and 30 wrong.
+- the one-wording map rescued 6 and lost 6, so 0.
+- the averaged map rescued 9 and lost 2, so +7. compared site by site with the one-wording map, it won 7 times and lost 0.
+- its single fix also scored +7. the averaged map against its single fix was 2 wins and 2 losses, a tie.
+- the three shuffled maps scored +5 (seed 101), +10 (seed 211) and +9 (seed 307). the averaged map lost to seed 211 by 0 wins to 3 losses, and to seed 307 by 0 wins to 2 losses.
+- Qwen3-8B got 15 of the 1.7B's 30 misses right. the averaged map rescued 5 of those 15, the same as its single fix, while two of the shuffled maps rescued 7 each.
+- 12 of the 13 training questions kept at least one new wording. the three new wordings were answered correctly on 3, 12 and 9 of the questions.
 
-Inputs are pinned by SHA-256 in the harness, and the completed report records its own script hash. Keep the incomplete run1 and completed run2 files as separate records.
+the averaged map beat the one-wording map on these sites, but it failed the rule we set in advance: it tied its single fix and lost to two shuffled maps. so this gain doesn't show that pairing each 8B hidden state with its own question helped. the study is still limited to 12 training questions, one set of 96 test sites and one relation. there's no confidence interval and no repeat.
+
+the strict grader counts a reply only when it starts with the country. counted by the right country anywhere in the first line, the 1.7B alone and the averaged map both got 79 of 96. see the [Dec 11 recount](2026-12-11-counting-by-meaning.md).
+
+## data notes
+
+the public LRE endpoint returned a `country_language.json` whose hash differs from the frozen manifest, so the fetcher stopped as designed. for this run, the cached dataset was checked file by file against all 26 expected hashes before it was placed in the checkout as ignored local input. the dataset files aren't committed.
+
+the harness pins every input by SHA-256, and the completed run records its own script hash. the incomplete run1 and the completed run2 stay as separate records.
