@@ -1,30 +1,86 @@
-# Cross-model activation mapping study
+# cross-model activation mapping
 
-This repository contains the reports, frozen outputs, historical scripts, and next-run harness for an exploratory Qwen3 donor-to-recipient activation-mapping study.
+this repo holds a small study built on [Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) from Hazy Research. Plato's Key rotates and scales one model's hidden state for a subject into another model's space and swaps it in. across their 20 model pairs, the receiving model then answered with the first model's fact in a median of 41% of cases.
 
-## Research question
+we tried a different use of the same idea. we asked whether Qwen3-8B-Base's hidden state can predict a fix that makes Qwen3-1.7B-Base answer its own country questions correctly, and whether that fix does better than a single fix used on every question.
 
-Can a hidden-state map from Qwen3-8B-Base predict a useful edit for Qwen3-1.7B-Base, beyond a shared average edit, on country-recall prompts?
+so far, the fixes raised the score on some sets of questions and lowered it on others, and a single fix used on every question did about as well each time. we haven't seen the 8B's state add anything we could measure.
 
-The goal is correct recipient answers. A map-specific result also has to beat same-size mean and shuffled controls; accuracy gains from a shared direction alone do not show that the donor-conditioned map helped.
+## how the fix works
 
-## Current evidence
+every question uses the same prompt, `What country is {site} in? It is in`. we read each model's hidden state at the prompt's last token, after block 11. that's 4,096 numbers for the 8B and 2,048 for the 1.7B.
 
-The initial 64-site cohort favored the paired map by four net answers over the best controls. Its 23-subject replication did not. A later estimator follow-up selected rank-8 truncated Procrustes on development, but scored 60/96 on the new test versus 62/96 clean. Most recently, a multi-wording target scored net +7 on a fresh 96-site test and beat the single-rewrite map, but tied the shared-mean control and lost to two shuffled maps. The evidence still does not show a useful donor-specific map gain.
+to train, we picked 13 questions the 8B answered correctly and the 1.7B missed, but got right again when reworded as `{site} is in the country of`. for each one, the training fix is the change in the 1.7B's hidden state between the two wordings. we then fit a rotate-and-scale map (a Procrustes map) from the 8B's hidden state to that change.
 
-The estimator comparison and its limitations are in [`reports/2026-12-10-map-fit-audit.md`](reports/2026-12-10-map-fit-audit.md). Raw successful and incomplete run reports are in `results/`.
+on a new question, the map turns the 8B's hidden state into a predicted fix, and we add that fix to the 1.7B's own hidden state while it answers. the 1.7B's weights stay unchanged. both models run in bf16 with greedy decoding.
 
-## Repository layout
+a gain only counts for the 8B if it beats fixes of the same size that can't carry what the 8B knows about each question:
 
-- `reports/` contains the audit, experimental decision, and scope limits.
-- `results/` contains raw JSON Lines reports, including the first stopped attempt and the completed estimator comparison.
-- `harness/` contains the estimator comparison, its historical script dependency closure and manifests, and a hash-verifying fetcher for the LRE fact files.
+- **single fix:** the average of the 13 training fixes, used on every question.
+- **shuffled maps:** maps fit after matching each 8B state with another question's fix.
+- **random noise:** a random direction of the same size, in the earlier runs.
 
-Model checkpoints and activation-cache tensors are not included. The harness expects the pinned Hugging Face snapshots and the earlier frozen activation captures to be available locally on a CUDA machine.
+## how we count right answers
 
-## Run the estimator harness
+the run files use a strict grader, `harness/audit_platos_key_scoring.py`. a reply counts only when it begins with an accepted country name, after dropping a leading "the city of", "the town of" or "the municipality of". so "the United States.", "the Philippines." and "the state of Rajasthan, India." all count as wrong.
 
-The entry point is `harness/test_lre_residual_map_estimators.py`. It uses the adjacent historical helper modules and frozen inputs. Run from this directory with Python 3.12, PyTorch, Transformers, `safetensors`, and the cached Qwen3 model snapshots:
+`analysis/count_by_meaning.py` adds a second count. a reply is right when an accepted country name appears anywhere in its first line. the script only reads the frozen run files. its limits are in the [Dec 11 report](reports/2026-12-11-counting-by-meaning.md).
+
+## results
+
+each 96-site cell shows the strict count, then the first-line count. the LRE questions come from the [LRE](https://lre.baulab.info/) landmark-to-country relation, and the sites come from UNESCO's World Heritage list. no test question was used in training.
+
+| test set | run file | Qwen3-1.7B alone | with the 8B's fix | with the single fix | Qwen3-8B alone |
+|---|---|---|---|---|---|
+| 64 LRE questions | `lre_residual_map.jsonl` | 31 | 39 | 35 | 27 |
+| 23 more LRE questions | `lre_residual_map_replication.jsonl` | 16 | 18 | 19 | 18 |
+| 96 World Heritage sites | `lre_residual_map_estimators_run2.jsonl` (development) | 60 / 73 | 68 / 74 | 68 / 76 | 75 / 86 |
+| 96 different sites | `lre_residual_map_estimators_run2.jsonl` (test) | 62 / 74 | 60 / 68 | 59 / 70 | 73 / 89 |
+| 96 more sites, fixes rebuilt from up to 4 wordings | `lre_residual_map_target_variants_run2.jsonl` | 66 / 79 | 73 / 79 | 73 / 78 | 76 / 89 |
+
+on the first 96 sites we also compared other ways of fitting the map, and the selection rule picked a rank-8 Procrustes map, which scored 70. on the next 96 it scored 60, below the 1.7B alone at 62.
+
+## what we measured
+
+- the 8B's fix beat the single fix by more than one answer only on the first 64 questions, 39 to 35. after that, under the strict grader, it scored 18 to 19, 68 to 68, 60 to 59 and 73 to 73.
+- counted by the first line, the 8B's fix changed the 1.7B's score by +1, −6 and 0 on the three sets of 96 sites.
+- on the second 96 sites, the 8B's fix broke 11 replies that had the right country in the first line, and Qwen3-8B had the right country on all 11. the Maya Site of Copan went from "Honduras." to "Guatemala.", and the Badain Jaran Desert from "China." to "Mongolia.". the single fix broke 10 of those same 11 and no others.
+- one of the 11, Vegaøyan, now reads "the Norwegian archipelago of the same name…". that still points to Norway, and the first-line count misses it because it looks for "Norway". read by hand, both fixes broke the same 10 sites, and one of those, La Fortaleza going from "the United States." to "Puerto Rico.", is a judgment call.
+- on the third set, two of the three shuffled maps scored higher than the rebuilt 8B's fix: 76 and 75 against 73 under the strict grader, and 81 and 79 against 79 by the first line.
+
+## what we infer
+
+- most of the strict gains came from the 1.7B starting its reply with the country name, since the first-line count barely moved. every training fix comes from a wording that ends right before the country, so it pushes the reply to start with one.
+- the same push seems to cause some breaks. when the 1.7B already had the country, the fix often swapped in a neighbouring country or an old region instead, like "Etruria." for Italy.
+- across these sets, the 8B's hidden state for each question added nothing we could measure over one fix used on every question.
+
+## what we don't know
+
+- why the same unchanged fix gained 8 answers on the first 96 sites and lost 2 on the next 96.
+- whether other relations, other layers or a larger training set would change this. 13 training questions pin down at most 12 directions of the map.
+- how this behaves on new countries. the World Heritage sets don't share sites, but they can share countries.
+- anything about Plato's Key's own results. their test replaces the hidden state at the subject's last token, while we add a predicted change at the prompt's last token.
+
+## repo layout
+
+- `reports/` has one write-up per step, with the setup, the rule for success fixed before each run, and the limits.
+- `results/` has the raw JSON Lines output of each run. two stopped first attempts are kept as separate records.
+- `harness/` has the scripts as executed, their helper modules, the frozen inputs and a fetcher for the LRE files.
+- `analysis/` has the first-line recount.
+
+model weights and activation captures aren't included. the harness expects the pinned Hugging Face snapshots and the earlier frozen activation captures on a local CUDA machine.
+
+## run it
+
+first fetch and check the LRE files:
+
+```bash
+python harness/fetch_lre_data.py
+```
+
+the fetcher only accepts files whose SHA-256 matches the frozen manifest. the live LRE endpoint has since changed `country_language.json`, so the fetcher currently stops at that file. for our runs, the cached 26-file dataset was checked against every manifest hash instead. the dataset itself stays out of the repo.
+
+then run a harness from the repo root with Python 3.12, PyTorch, Transformers, `safetensors` and the cached Qwen3 snapshots. for example, the map comparison:
 
 ```bash
 python harness/test_lre_residual_map_estimators.py \
@@ -32,33 +88,21 @@ python harness/test_lre_residual_map_estimators.py \
   --output results/lre_residual_map_estimators.jsonl
 ```
 
-First fetch and verify the LRE source files:
+every harness refuses to overwrite an output file. the helper modules are copied unchanged from the original experiment, because they check the hashes of the frozen reports and inputs.
+
+to recount the World Heritage runs by first line:
 
 ```bash
-python harness/fetch_lre_data.py
+python analysis/count_by_meaning.py
 ```
 
-The live LRE file endpoint has since changed `country_language.json` relative to the pinned report hash, so the fetcher currently stops at that mismatch. For this run, the previously cached 26-file dataset was checked against every manifest hash and used for the plan-only check. Keep the raw dataset out of the repository; the helper refuses mismatched content rather than silently using it.
+data terms and attribution are in [`DATA_SOURCES.md`](DATA_SOURCES.md), and file hashes are in `SHA256SUMS`.
 
-The script refuses to overwrite an output. It uses the previously reported 96-site UNESCO cohort for development, chooses the estimator there, and evaluates the frozen choice on a second deterministic 96-site cohort with disjoint site IDs and subjects. The cohorts can contain the same countries, so this is not a country-disjoint generalization test. The helper modules are copied unchanged from the local experiment harness because they verify frozen report and source hashes; the dependency closure is larger than the new experiment itself. Data terms and attribution are in [`DATA_SOURCES.md`](DATA_SOURCES.md).
+## provenance
 
-The estimator comparison has been run once. Its report and outcome are in `results/lre_residual_map_estimators_run2.jsonl`; the incomplete first attempt is preserved as `results/lre_residual_map_estimators_run1_incomplete.jsonl`. The clean run did not meet the success rule, so do not treat it as evidence that the donor-specific map improves the recipient.
-
-## Residual target wording experiment
-
-The current 13 fit targets all use one alternate wording (`"{} is in the country of"`). The next harness tests whether that single wording makes the learned target map brittle. It compares the single-rewrite target with a target averaging the single rewrite and up to three fixed wordings, using only variants for which the 1.7B answer is correct. Both maps use the same eligible fit subjects and the same full Procrustes estimator. Every evaluated map and control is dose-matched to the single-rewrite map.
-
-The new templates, eligibility floor (eight of the thirteen frozen fit subjects), and test cohort were fixed before the run. The 192 previously seen UNESCO sites were development data; the final 96-site set was disjoint by UNESCO site ID and normalized subject. Countries may overlap. The success rule required positive net gain over clean 1.7B and positive paired wins over the single-rewrite map, the multi-target mean, and each of three shuffled maps.
-
-On the fresh test, clean 1.7B scored 66/96. The single-rewrite map had net 0 (6 rescues, 6 losses); the multi-wording map had net +7 (9 rescues, 2 losses) and beat the single-rewrite map in 7 paired cases with no losses. But it tied its mean control (2 wins, 2 losses) and lost to shuffled seeds 211 and 307, which scored net +10 and +9 over clean. The donor was correct on 15 recipient misses; the multi map rescued 5, matching the mean and trailing those two shuffled maps. The result does not establish useful donor-specific mapping.
-
-All 12 eligible fit rows, per-template coverage, the incomplete first attempt, and full held-out per-prompt outputs are preserved in `results/lre_residual_map_target_variants_run1_incomplete.jsonl` and `results/lre_residual_map_target_variants_run2.jsonl`. Protocol and interpretation limits are in [`reports/2026-12-10-residual-target-wording-experiment.md`](reports/2026-12-10-residual-target-wording-experiment.md).
-
-## Provenance
-
-- Models: Qwen3-8B-Base revision `49e3418fbbbca6ecbdf9608b4d22e5a407081db4`; Qwen3-1.7B-Base revision `ea980cb0a6c2ae4b936e82123acc929f1cec04c1`.
+- models: Qwen3-8B-Base revision `49e3418fbbbca6ecbdf9608b4d22e5a407081db4`, and Qwen3-1.7B-Base revision `ea980cb0a6c2ae4b936e82123acc929f1cec04c1`.
 - LRE Relations data revision: `1b9ec3cf2b8368e42bde7e80fcef384312a6ec07`.
 - UNESCO snapshot SHA-256: `75a318ffbcde03ed5298d389e08e4cee92abd3a0c632bf3f60e695ab15ca1842`.
-- Prior 96-site donor-contribution report SHA-256: `095eb41270abfbcb8373460884462e158c545ea174fd6f4d0b96739b5693d019`.
+- earlier 96-site donor-contribution report SHA-256: `095eb41270abfbcb8373460884462e158c545ea174fd6f4d0b96739b5693d019`.
 
-The scripts are preserved as executed. For method context, see the Hazy Research [Plato’s Key paper](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key), the [LRE project](https://lre.baulab.info/), and the [UNESCO World Heritage dataset](https://data.unesco.org/explore/dataset/whc001/).
+for background, see the Hazy Research [Plato's Key post](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key), the [LRE project](https://lre.baulab.info/) and the [UNESCO World Heritage dataset](https://data.unesco.org/explore/dataset/whc001/).
