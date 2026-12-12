@@ -2,8 +2,8 @@ fb4ed086ddf0b9e0af692cf90c6c9ecbcb7d9af83d01446b99f8d642c2938301  ./.gitignore
 8f02397d4e51b6924264bc9516bcb63db3a7db9db7084c167bbddeb10aa65d68  ./DATA_SOURCES.md
 83abf86a4867e3bf73558baa77244096f8d0a72eadceaf5e046952e5d699fa35  ./LICENSE
 30559c142a5241c029fbe7845358017d8b33480fbae0bcbeef19245b422de537  ./NOTICE.md
-26737bba8409cd82bae1f3a64f5c980f7f2863af722a5e6422e981bb984c8245  ./README.md
-c7badc2bb96e3dea46cba7f985205edf2bae8552c525fa49531e934ba5f2df5f  ./analysis/count_by_meaning.py
+99b40914d213f62ab2ad61c8cc83c5fdbd6243e365910351080a5dca23d633a3  ./README.md
+f0f80b91a8f91275888b3279cc0858e5d1b6a0c69af9fd33bb6032f554e48293  ./analysis/count_by_meaning.py
 ff3dd4f51755dabb5d357398077f745abf656bfd2c35ffb0c210769179d383b9  ./harness/__pycache__/audit_platos_key_scoring.cpython-312.pyc
 ee7f06481f2529381f883c8da18e23d41c359cbe0b8eb73c304816485bbeea16  ./harness/__pycache__/compare_capital_ranks.cpython-312.pyc
 e5a3d056a622e1d704c375dd65434ce9087ccd7b47585a202c7499d4e684f7d6  ./harness/__pycache__/compare_capital_residual.cpython-312.pyc
@@ -84,8 +84,8 @@ aed0f2cf5f8e3719631d9ff6908718c3a07581168a5a2800cb5f9dead6fcb721  ./harness/test
 75a318ffbcde03ed5298d389e08e4cee92abd3a0c632bf3f60e695ab15ca1842  ./harness/unesco_world_heritage_2026-12-09.json
 73f562ea2d04b972a686dc76110a81e393b5c5f69ed00911ea60dd408c9b3d56  ./reports/2026-12-08-donor-residual-map-original-report.md
 f0c95df9cceacb04d78e4e384e22de6b1325d052a9486b6532a6dcc75596f15c  ./reports/2026-12-10-map-fit-audit.md
-8dd39f4623376f508a655fff9a9966339ff527b2626a1e37179cbae91028ed54  ./reports/2026-12-10-residual-target-wording-experiment.md
-2ff22223ae76c0cc6c63b019eec1298255a1ead54106f67f1ae1e865fcfe0499  ./reports/2026-12-11-counting-by-meaning.md
+61442bd1713c4f5967a664c9e461ac18c58d3fdd58dd687427a4253d91e0783d  ./reports/2026-12-10-residual-target-wording-experiment.md
+d2214cc1ec616943569f49017191e64718b1db0da530ddbb75c8dd6b4269c358  ./reports/2026-12-11-counting-by-meaning.md
 095eb41270abfbcb8373460884462e158c545ea174fd6f4d0b96739b5693d019  ./results/lre_donor_contribution.jsonl
 54b5b848dd95adfe21ef64ea79fa59d781bc2f10c4d93d43e96599d5668334e8  ./results/lre_residual_map.jsonl
 f660e5816880f40151be68fe603494a5fa9fb167bcc7f89c53816f1895751082  ./results/lre_residual_map_estimators_run1_incomplete.jsonl
