@@ -1,15 +1,15 @@
-"""recount the World Heritage runs by meaning as well as by format.
+"""Recount the World Heritage runs by meaning as well as by format.
 
-the run files grade a reply as right only when it begins with an accepted country name
+The run files grade a reply as right only when it begins with an accepted country name
 (after dropping a leading "the city of", "the town of" or "the municipality of"; see
-harness/audit_platos_key_scoring.py). so " the country of Iran." counts as wrong.
+harness/audit_platos_key_scoring.py). So " the country of Iran." counts as wrong.
 
-this script adds a looser count: a reply is right when an accepted country name appears
-anywhere in its first line (case-insensitive substring match). it reads two frozen run
+This script adds a looser count: a reply is right when an accepted country name appears
+anywhere in its first line (case-insensitive substring match). It reads two frozen run
 files, prints both counts for each set of 96 sites, and lists which answers each fix
-broke or repaired under the looser count. it changes no files.
+broke or repaired under the looser count. It changes no files.
 
-usage, from the repository root:
+Usage, from the repository root:
     python analysis/count_by_meaning.py
 """
 import json
@@ -47,7 +47,7 @@ def report(name, records, cohort, sites, setups):
     donor = next(r for r in records if r["kind"] == "donor")[cohort]
     assert len(donor) == len(sites)
     print(f"\n{name} ({len(sites)} sites)")
-    print(f"  {'setup':<38}{'starts with country':>20}{'country in first line':>24}")
+    print(f"  {'Setup':<38}{'Starts with country':>20}{'Country in first line':>24}")
     rows = {}
     for label, arm in [("Qwen3-1.7B alone", "clean")] + setups:
         results = setup_results(records, cohort, arm)
@@ -75,28 +75,28 @@ def main():
     estimators = load(ESTIMATORS)
     manifest = estimators[0]
     setups = [("8B's fix (full Procrustes map)", "legacy_full_procrustes"),
-              ("single fix (shared mean)", "shared_mean")]
-    report("first set: development cohort", estimators, "development", manifest["development"], setups)
-    rows, donor = report("second set: fresh cohort", estimators, "test", manifest["fresh"], setups)
+              ("Single fix (shared mean)", "shared_mean")]
+    report("First set: development cohort", estimators, "development", manifest["development"], setups)
+    rows, donor = report("Second set: fresh cohort", estimators, "test", manifest["fresh"], setups)
 
     sites = manifest["fresh"]
     alone_results, alone = rows["Qwen3-1.7B alone"]
     fix_results, fix = rows[setups[0][0]]
     _, single = rows[setups[1][0]]
-    print("\n  answers the 8B's fix broke on the second set (first line of each reply, cut at 60 characters):")
+    print("\n  Answers the 8B's fix broke on the second set (first line of each reply, cut at 60 characters):")
     for i in (i for i in range(len(sites)) if alone[i] and not fix[i]):
         print(f"  - {sites[i]['subject']}: alone {first_line(alone_results[i]['text'])[:60]!r}"
               f" -> fix {first_line(fix_results[i]['text'])[:60]!r}"
-              f" | 8B {first_line(donor[i]['text'])[:60]!r} | single fix also broke it: {not single[i]}")
+              f" | 8B {first_line(donor[i]['text'])[:60]!r} | Single fix also broke it: {not single[i]}")
 
     wordings = load(WORDINGS)
     setups = [("8B's fix, rebuilt from up to 4 wordings", "multi_template_map"),
-              ("single fix, rebuilt from up to 4 wordings", "multi_mean"),
+              ("Single fix, rebuilt from up to 4 wordings", "multi_mean"),
               ("8B's fix from 1 wording", "single_rewrite_map"),
-              ("shuffled map, seed 101", "multi_shuffle_101"),
-              ("shuffled map, seed 211", "multi_shuffle_211"),
-              ("shuffled map, seed 307", "multi_shuffle_307")]
-    report("third set: fresh cohort, rebuilt fixes", wordings, "test", wordings[0]["fresh"], setups)
+              ("Shuffled map, seed 101", "multi_shuffle_101"),
+              ("Shuffled map, seed 211", "multi_shuffle_211"),
+              ("Shuffled map, seed 307", "multi_shuffle_307")]
+    report("Third set: fresh cohort, rebuilt fixes", wordings, "test", wordings[0]["fresh"], setups)
 
 
 if __name__ == "__main__":
