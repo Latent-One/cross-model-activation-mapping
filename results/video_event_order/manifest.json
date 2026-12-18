@@ -1,0 +1,6082 @@
+[
+  {
+    "id": "fit-000",
+    "split": "fit",
+    "objects": [
+      "hexagon",
+      "diamond"
+    ],
+    "colors": [
+      0,
+      2
+    ],
+    "positions": [
+      [
+        102,
+        102
+      ],
+      [
+        219,
+        91
+      ]
+    ],
+    "background": [
+      23,
+      47,
+      27
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-001",
+    "split": "fit",
+    "objects": [
+      "square",
+      "star"
+    ],
+    "colors": [
+      3,
+      0
+    ],
+    "positions": [
+      [
+        87,
+        83
+      ],
+      [
+        233,
+        93
+      ]
+    ],
+    "background": [
+      19,
+      36,
+      31
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      2,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-002",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "triangle"
+    ],
+    "colors": [
+      3,
+      0
+    ],
+    "positions": [
+      [
+        84,
+        92
+      ],
+      [
+        231,
+        91
+      ]
+    ],
+    "background": [
+      54,
+      28,
+      63
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-003",
+    "split": "fit",
+    "objects": [
+      "triangle",
+      "hexagon"
+    ],
+    "colors": [
+      0,
+      3
+    ],
+    "positions": [
+      [
+        99,
+        99
+      ],
+      [
+        228,
+        84
+      ]
+    ],
+    "background": [
+      43,
+      49,
+      26
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-004",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "star"
+    ],
+    "colors": [
+      0,
+      3
+    ],
+    "positions": [
+      [
+        94,
+        128
+      ],
+      [
+        218,
+        118
+      ]
+    ],
+    "background": [
+      19,
+      53,
+      40
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-005",
+    "split": "fit",
+    "objects": [
+      "circle",
+      "diamond"
+    ],
+    "colors": [
+      3,
+      1
+    ],
+    "positions": [
+      [
+        94,
+        119
+      ],
+      [
+        237,
+        138
+      ]
+    ],
+    "background": [
+      38,
+      18,
+      31
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-006",
+    "split": "fit",
+    "objects": [
+      "hexagon",
+      "triangle"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        93,
+        112
+      ],
+      [
+        236,
+        92
+      ]
+    ],
+    "background": [
+      29,
+      59,
+      60
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      0,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-007",
+    "split": "fit",
+    "objects": [
+      "star",
+      "circle"
+    ],
+    "colors": [
+      3,
+      1
+    ],
+    "positions": [
+      [
+        97,
+        100
+      ],
+      [
+        225,
+        119
+      ]
+    ],
+    "background": [
+      24,
+      53,
+      57
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      2,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-008",
+    "split": "fit",
+    "objects": [
+      "square",
+      "hexagon"
+    ],
+    "colors": [
+      1,
+      0
+    ],
+    "positions": [
+      [
+        93,
+        117
+      ],
+      [
+        221,
+        103
+      ]
+    ],
+    "background": [
+      28,
+      38,
+      58
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-009",
+    "split": "fit",
+    "objects": [
+      "triangle",
+      "diamond"
+    ],
+    "colors": [
+      2,
+      1
+    ],
+    "positions": [
+      [
+        101,
+        113
+      ],
+      [
+        215,
+        134
+      ]
+    ],
+    "background": [
+      27,
+      47,
+      55
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      0,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-010",
+    "split": "fit",
+    "objects": [
+      "triangle",
+      "star"
+    ],
+    "colors": [
+      2,
+      0
+    ],
+    "positions": [
+      [
+        96,
+        116
+      ],
+      [
+        234,
+        90
+      ]
+    ],
+    "background": [
+      64,
+      51,
+      51
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-011",
+    "split": "fit",
+    "objects": [
+      "star",
+      "triangle"
+    ],
+    "colors": [
+      1,
+      3
+    ],
+    "positions": [
+      [
+        104,
+        114
+      ],
+      [
+        214,
+        128
+      ]
+    ],
+    "background": [
+      34,
+      41,
+      43
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      0,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-012",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "triangle"
+    ],
+    "colors": [
+      1,
+      3
+    ],
+    "positions": [
+      [
+        91,
+        93
+      ],
+      [
+        230,
+        120
+      ]
+    ],
+    "background": [
+      31,
+      62,
+      39
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-013",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "square"
+    ],
+    "colors": [
+      2,
+      0
+    ],
+    "positions": [
+      [
+        85,
+        133
+      ],
+      [
+        228,
+        86
+      ]
+    ],
+    "background": [
+      62,
+      23,
+      25
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      0,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-014",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "hexagon"
+    ],
+    "colors": [
+      1,
+      0
+    ],
+    "positions": [
+      [
+        101,
+        107
+      ],
+      [
+        224,
+        119
+      ]
+    ],
+    "background": [
+      34,
+      21,
+      36
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      1,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-015",
+    "split": "fit",
+    "objects": [
+      "square",
+      "hexagon"
+    ],
+    "colors": [
+      1,
+      3
+    ],
+    "positions": [
+      [
+        104,
+        86
+      ],
+      [
+        236,
+        134
+      ]
+    ],
+    "background": [
+      21,
+      34,
+      23
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-016",
+    "split": "fit",
+    "objects": [
+      "star",
+      "square"
+    ],
+    "colors": [
+      3,
+      1
+    ],
+    "positions": [
+      [
+        88,
+        134
+      ],
+      [
+        234,
+        96
+      ]
+    ],
+    "background": [
+      18,
+      52,
+      31
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-017",
+    "split": "fit",
+    "objects": [
+      "circle",
+      "star"
+    ],
+    "colors": [
+      3,
+      0
+    ],
+    "positions": [
+      [
+        96,
+        141
+      ],
+      [
+        234,
+        110
+      ]
+    ],
+    "background": [
+      29,
+      42,
+      32
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      2,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-018",
+    "split": "fit",
+    "objects": [
+      "square",
+      "diamond"
+    ],
+    "colors": [
+      2,
+      1
+    ],
+    "positions": [
+      [
+        92,
+        114
+      ],
+      [
+        231,
+        134
+      ]
+    ],
+    "background": [
+      58,
+      33,
+      24
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-019",
+    "split": "fit",
+    "objects": [
+      "hexagon",
+      "triangle"
+    ],
+    "colors": [
+      3,
+      2
+    ],
+    "positions": [
+      [
+        86,
+        94
+      ],
+      [
+        225,
+        88
+      ]
+    ],
+    "background": [
+      49,
+      19,
+      48
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      2,
+      1
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-020",
+    "split": "fit",
+    "objects": [
+      "hexagon",
+      "circle"
+    ],
+    "colors": [
+      2,
+      0
+    ],
+    "positions": [
+      [
+        103,
+        100
+      ],
+      [
+        221,
+        86
+      ]
+    ],
+    "background": [
+      29,
+      44,
+      31
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      0,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-021",
+    "split": "fit",
+    "objects": [
+      "circle",
+      "diamond"
+    ],
+    "colors": [
+      3,
+      1
+    ],
+    "positions": [
+      [
+        94,
+        87
+      ],
+      [
+        235,
+        95
+      ]
+    ],
+    "background": [
+      24,
+      25,
+      18
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-022",
+    "split": "fit",
+    "objects": [
+      "star",
+      "triangle"
+    ],
+    "colors": [
+      1,
+      2
+    ],
+    "positions": [
+      [
+        98,
+        85
+      ],
+      [
+        225,
+        128
+      ]
+    ],
+    "background": [
+      59,
+      47,
+      21
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-023",
+    "split": "fit",
+    "objects": [
+      "square",
+      "diamond"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        104,
+        94
+      ],
+      [
+        222,
+        131
+      ]
+    ],
+    "background": [
+      28,
+      63,
+      64
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-024",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "circle"
+    ],
+    "colors": [
+      3,
+      1
+    ],
+    "positions": [
+      [
+        82,
+        101
+      ],
+      [
+        237,
+        90
+      ]
+    ],
+    "background": [
+      30,
+      38,
+      36
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      2,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-025",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "triangle"
+    ],
+    "colors": [
+      1,
+      3
+    ],
+    "positions": [
+      [
+        93,
+        90
+      ],
+      [
+        217,
+        118
+      ]
+    ],
+    "background": [
+      52,
+      37,
+      29
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      2,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-026",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "star"
+    ],
+    "colors": [
+      0,
+      2
+    ],
+    "positions": [
+      [
+        85,
+        124
+      ],
+      [
+        223,
+        92
+      ]
+    ],
+    "background": [
+      53,
+      61,
+      39
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-027",
+    "split": "fit",
+    "objects": [
+      "square",
+      "circle"
+    ],
+    "colors": [
+      2,
+      0
+    ],
+    "positions": [
+      [
+        94,
+        128
+      ],
+      [
+        214,
+        107
+      ]
+    ],
+    "background": [
+      45,
+      34,
+      36
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      2,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-028",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "star"
+    ],
+    "colors": [
+      3,
+      2
+    ],
+    "positions": [
+      [
+        101,
+        88
+      ],
+      [
+        228,
+        129
+      ]
+    ],
+    "background": [
+      59,
+      29,
+      40
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-029",
+    "split": "fit",
+    "objects": [
+      "square",
+      "star"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        93,
+        93
+      ],
+      [
+        234,
+        113
+      ]
+    ],
+    "background": [
+      44,
+      62,
+      57
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      1,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-030",
+    "split": "fit",
+    "objects": [
+      "circle",
+      "diamond"
+    ],
+    "colors": [
+      0,
+      3
+    ],
+    "positions": [
+      [
+        83,
+        106
+      ],
+      [
+        222,
+        138
+      ]
+    ],
+    "background": [
+      51,
+      53,
+      19
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      2,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-031",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "hexagon"
+    ],
+    "colors": [
+      0,
+      3
+    ],
+    "positions": [
+      [
+        99,
+        131
+      ],
+      [
+        227,
+        83
+      ]
+    ],
+    "background": [
+      61,
+      39,
+      48
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      2,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-032",
+    "split": "fit",
+    "objects": [
+      "square",
+      "diamond"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        104,
+        106
+      ],
+      [
+        218,
+        138
+      ]
+    ],
+    "background": [
+      20,
+      53,
+      33
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      0,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-033",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "square"
+    ],
+    "colors": [
+      0,
+      3
+    ],
+    "positions": [
+      [
+        95,
+        134
+      ],
+      [
+        222,
+        133
+      ]
+    ],
+    "background": [
+      52,
+      57,
+      40
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      2,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-034",
+    "split": "fit",
+    "objects": [
+      "circle",
+      "diamond"
+    ],
+    "colors": [
+      1,
+      0
+    ],
+    "positions": [
+      [
+        83,
+        87
+      ],
+      [
+        235,
+        103
+      ]
+    ],
+    "background": [
+      30,
+      53,
+      47
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-035",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "hexagon"
+    ],
+    "colors": [
+      0,
+      1
+    ],
+    "positions": [
+      [
+        93,
+        88
+      ],
+      [
+        231,
+        137
+      ]
+    ],
+    "background": [
+      45,
+      48,
+      34
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-036",
+    "split": "fit",
+    "objects": [
+      "circle",
+      "square"
+    ],
+    "colors": [
+      2,
+      0
+    ],
+    "positions": [
+      [
+        91,
+        89
+      ],
+      [
+        224,
+        134
+      ]
+    ],
+    "background": [
+      28,
+      59,
+      25
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-037",
+    "split": "fit",
+    "objects": [
+      "triangle",
+      "star"
+    ],
+    "colors": [
+      1,
+      2
+    ],
+    "positions": [
+      [
+        99,
+        141
+      ],
+      [
+        228,
+        101
+      ]
+    ],
+    "background": [
+      25,
+      22,
+      45
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      0,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-038",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "star"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        92,
+        108
+      ],
+      [
+        235,
+        122
+      ]
+    ],
+    "background": [
+      40,
+      27,
+      55
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-039",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "triangle"
+    ],
+    "colors": [
+      3,
+      1
+    ],
+    "positions": [
+      [
+        83,
+        98
+      ],
+      [
+        225,
+        111
+      ]
+    ],
+    "background": [
+      51,
+      55,
+      60
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-040",
+    "split": "fit",
+    "objects": [
+      "hexagon",
+      "triangle"
+    ],
+    "colors": [
+      1,
+      3
+    ],
+    "positions": [
+      [
+        98,
+        131
+      ],
+      [
+        228,
+        114
+      ]
+    ],
+    "background": [
+      58,
+      38,
+      31
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      2,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-041",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "star"
+    ],
+    "colors": [
+      1,
+      2
+    ],
+    "positions": [
+      [
+        96,
+        114
+      ],
+      [
+        232,
+        114
+      ]
+    ],
+    "background": [
+      37,
+      35,
+      61
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-042",
+    "split": "fit",
+    "objects": [
+      "star",
+      "hexagon"
+    ],
+    "colors": [
+      3,
+      0
+    ],
+    "positions": [
+      [
+        99,
+        118
+      ],
+      [
+        221,
+        135
+      ]
+    ],
+    "background": [
+      57,
+      35,
+      63
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-043",
+    "split": "fit",
+    "objects": [
+      "star",
+      "circle"
+    ],
+    "colors": [
+      2,
+      0
+    ],
+    "positions": [
+      [
+        89,
+        123
+      ],
+      [
+        224,
+        122
+      ]
+    ],
+    "background": [
+      42,
+      58,
+      20
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      2,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-044",
+    "split": "fit",
+    "objects": [
+      "star",
+      "circle"
+    ],
+    "colors": [
+      1,
+      0
+    ],
+    "positions": [
+      [
+        85,
+        134
+      ],
+      [
+        219,
+        141
+      ]
+    ],
+    "background": [
+      51,
+      21,
+      53
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-045",
+    "split": "fit",
+    "objects": [
+      "circle",
+      "hexagon"
+    ],
+    "colors": [
+      3,
+      0
+    ],
+    "positions": [
+      [
+        86,
+        123
+      ],
+      [
+        223,
+        132
+      ]
+    ],
+    "background": [
+      64,
+      28,
+      50
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-046",
+    "split": "fit",
+    "objects": [
+      "triangle",
+      "hexagon"
+    ],
+    "colors": [
+      1,
+      0
+    ],
+    "positions": [
+      [
+        93,
+        96
+      ],
+      [
+        223,
+        98
+      ]
+    ],
+    "background": [
+      47,
+      28,
+      43
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-047",
+    "split": "fit",
+    "objects": [
+      "hexagon",
+      "circle"
+    ],
+    "colors": [
+      2,
+      0
+    ],
+    "positions": [
+      [
+        99,
+        120
+      ],
+      [
+        232,
+        141
+      ]
+    ],
+    "background": [
+      24,
+      59,
+      53
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      1,
+      1
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-048",
+    "split": "fit",
+    "objects": [
+      "triangle",
+      "diamond"
+    ],
+    "colors": [
+      0,
+      2
+    ],
+    "positions": [
+      [
+        91,
+        90
+      ],
+      [
+        214,
+        108
+      ]
+    ],
+    "background": [
+      19,
+      59,
+      40
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      0,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-049",
+    "split": "fit",
+    "objects": [
+      "circle",
+      "triangle"
+    ],
+    "colors": [
+      1,
+      0
+    ],
+    "positions": [
+      [
+        104,
+        86
+      ],
+      [
+        237,
+        125
+      ]
+    ],
+    "background": [
+      35,
+      51,
+      27
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-050",
+    "split": "fit",
+    "objects": [
+      "circle",
+      "diamond"
+    ],
+    "colors": [
+      1,
+      3
+    ],
+    "positions": [
+      [
+        104,
+        134
+      ],
+      [
+        226,
+        110
+      ]
+    ],
+    "background": [
+      24,
+      38,
+      52
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-051",
+    "split": "fit",
+    "objects": [
+      "star",
+      "square"
+    ],
+    "colors": [
+      2,
+      1
+    ],
+    "positions": [
+      [
+        89,
+        106
+      ],
+      [
+        216,
+        107
+      ]
+    ],
+    "background": [
+      50,
+      62,
+      26
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      2,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-052",
+    "split": "fit",
+    "objects": [
+      "square",
+      "diamond"
+    ],
+    "colors": [
+      3,
+      2
+    ],
+    "positions": [
+      [
+        96,
+        91
+      ],
+      [
+        219,
+        132
+      ]
+    ],
+    "background": [
+      34,
+      40,
+      24
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      1,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-053",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "square"
+    ],
+    "colors": [
+      1,
+      2
+    ],
+    "positions": [
+      [
+        97,
+        98
+      ],
+      [
+        228,
+        96
+      ]
+    ],
+    "background": [
+      47,
+      48,
+      23
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-054",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "circle"
+    ],
+    "colors": [
+      1,
+      2
+    ],
+    "positions": [
+      [
+        102,
+        139
+      ],
+      [
+        218,
+        141
+      ]
+    ],
+    "background": [
+      42,
+      55,
+      34
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-055",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "triangle"
+    ],
+    "colors": [
+      0,
+      2
+    ],
+    "positions": [
+      [
+        98,
+        83
+      ],
+      [
+        214,
+        111
+      ]
+    ],
+    "background": [
+      53,
+      39,
+      24
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-056",
+    "split": "fit",
+    "objects": [
+      "square",
+      "diamond"
+    ],
+    "colors": [
+      2,
+      0
+    ],
+    "positions": [
+      [
+        84,
+        83
+      ],
+      [
+        220,
+        101
+      ]
+    ],
+    "background": [
+      36,
+      25,
+      26
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      0,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-057",
+    "split": "fit",
+    "objects": [
+      "circle",
+      "hexagon"
+    ],
+    "colors": [
+      0,
+      1
+    ],
+    "positions": [
+      [
+        84,
+        133
+      ],
+      [
+        220,
+        116
+      ]
+    ],
+    "background": [
+      64,
+      64,
+      35
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-058",
+    "split": "fit",
+    "objects": [
+      "star",
+      "hexagon"
+    ],
+    "colors": [
+      3,
+      1
+    ],
+    "positions": [
+      [
+        104,
+        108
+      ],
+      [
+        214,
+        138
+      ]
+    ],
+    "background": [
+      37,
+      29,
+      52
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-059",
+    "split": "fit",
+    "objects": [
+      "square",
+      "circle"
+    ],
+    "colors": [
+      0,
+      2
+    ],
+    "positions": [
+      [
+        100,
+        99
+      ],
+      [
+        214,
+        87
+      ]
+    ],
+    "background": [
+      45,
+      58,
+      37
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-060",
+    "split": "fit",
+    "objects": [
+      "square",
+      "diamond"
+    ],
+    "colors": [
+      1,
+      3
+    ],
+    "positions": [
+      [
+        91,
+        133
+      ],
+      [
+        215,
+        111
+      ]
+    ],
+    "background": [
+      18,
+      35,
+      55
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-061",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "triangle"
+    ],
+    "colors": [
+      1,
+      2
+    ],
+    "positions": [
+      [
+        94,
+        98
+      ],
+      [
+        226,
+        122
+      ]
+    ],
+    "background": [
+      37,
+      47,
+      31
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-062",
+    "split": "fit",
+    "objects": [
+      "circle",
+      "square"
+    ],
+    "colors": [
+      0,
+      1
+    ],
+    "positions": [
+      [
+        94,
+        112
+      ],
+      [
+        215,
+        107
+      ]
+    ],
+    "background": [
+      60,
+      64,
+      54
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-063",
+    "split": "fit",
+    "objects": [
+      "square",
+      "triangle"
+    ],
+    "colors": [
+      2,
+      0
+    ],
+    "positions": [
+      [
+        101,
+        119
+      ],
+      [
+        216,
+        107
+      ]
+    ],
+    "background": [
+      18,
+      64,
+      55
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      0,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-064",
+    "split": "fit",
+    "objects": [
+      "circle",
+      "triangle"
+    ],
+    "colors": [
+      3,
+      0
+    ],
+    "positions": [
+      [
+        92,
+        99
+      ],
+      [
+        229,
+        138
+      ]
+    ],
+    "background": [
+      64,
+      47,
+      62
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      2,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-065",
+    "split": "fit",
+    "objects": [
+      "circle",
+      "hexagon"
+    ],
+    "colors": [
+      2,
+      0
+    ],
+    "positions": [
+      [
+        97,
+        117
+      ],
+      [
+        233,
+        113
+      ]
+    ],
+    "background": [
+      35,
+      22,
+      31
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-066",
+    "split": "fit",
+    "objects": [
+      "square",
+      "hexagon"
+    ],
+    "colors": [
+      1,
+      3
+    ],
+    "positions": [
+      [
+        90,
+        133
+      ],
+      [
+        232,
+        105
+      ]
+    ],
+    "background": [
+      34,
+      59,
+      35
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-067",
+    "split": "fit",
+    "objects": [
+      "circle",
+      "square"
+    ],
+    "colors": [
+      3,
+      2
+    ],
+    "positions": [
+      [
+        103,
+        128
+      ],
+      [
+        229,
+        100
+      ]
+    ],
+    "background": [
+      19,
+      42,
+      19
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      2,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-068",
+    "split": "fit",
+    "objects": [
+      "square",
+      "hexagon"
+    ],
+    "colors": [
+      3,
+      2
+    ],
+    "positions": [
+      [
+        98,
+        100
+      ],
+      [
+        221,
+        82
+      ]
+    ],
+    "background": [
+      42,
+      64,
+      24
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-069",
+    "split": "fit",
+    "objects": [
+      "square",
+      "diamond"
+    ],
+    "colors": [
+      2,
+      0
+    ],
+    "positions": [
+      [
+        97,
+        85
+      ],
+      [
+        234,
+        132
+      ]
+    ],
+    "background": [
+      32,
+      32,
+      45
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      2,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-070",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "square"
+    ],
+    "colors": [
+      1,
+      0
+    ],
+    "positions": [
+      [
+        103,
+        87
+      ],
+      [
+        228,
+        102
+      ]
+    ],
+    "background": [
+      45,
+      41,
+      37
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      2,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-071",
+    "split": "fit",
+    "objects": [
+      "star",
+      "hexagon"
+    ],
+    "colors": [
+      0,
+      3
+    ],
+    "positions": [
+      [
+        103,
+        121
+      ],
+      [
+        228,
+        115
+      ]
+    ],
+    "background": [
+      61,
+      62,
+      64
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      2,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-072",
+    "split": "fit",
+    "objects": [
+      "star",
+      "square"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        97,
+        110
+      ],
+      [
+        237,
+        86
+      ]
+    ],
+    "background": [
+      33,
+      63,
+      64
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-073",
+    "split": "fit",
+    "objects": [
+      "hexagon",
+      "triangle"
+    ],
+    "colors": [
+      2,
+      1
+    ],
+    "positions": [
+      [
+        95,
+        82
+      ],
+      [
+        223,
+        89
+      ]
+    ],
+    "background": [
+      61,
+      56,
+      59
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      0,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-074",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "circle"
+    ],
+    "colors": [
+      2,
+      0
+    ],
+    "positions": [
+      [
+        96,
+        135
+      ],
+      [
+        218,
+        112
+      ]
+    ],
+    "background": [
+      44,
+      44,
+      50
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-075",
+    "split": "fit",
+    "objects": [
+      "circle",
+      "hexagon"
+    ],
+    "colors": [
+      0,
+      2
+    ],
+    "positions": [
+      [
+        105,
+        135
+      ],
+      [
+        222,
+        82
+      ]
+    ],
+    "background": [
+      26,
+      63,
+      37
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-076",
+    "split": "fit",
+    "objects": [
+      "triangle",
+      "diamond"
+    ],
+    "colors": [
+      3,
+      0
+    ],
+    "positions": [
+      [
+        89,
+        101
+      ],
+      [
+        235,
+        111
+      ]
+    ],
+    "background": [
+      26,
+      24,
+      22
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      0,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "fit-077",
+    "split": "fit",
+    "objects": [
+      "diamond",
+      "triangle"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        87,
+        119
+      ],
+      [
+        233,
+        97
+      ]
+    ],
+    "background": [
+      55,
+      28,
+      31
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-078",
+    "split": "fit",
+    "objects": [
+      "triangle",
+      "circle"
+    ],
+    "colors": [
+      0,
+      1
+    ],
+    "positions": [
+      [
+        100,
+        99
+      ],
+      [
+        230,
+        119
+      ]
+    ],
+    "background": [
+      47,
+      36,
+      51
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "fit-079",
+    "split": "fit",
+    "objects": [
+      "star",
+      "square"
+    ],
+    "colors": [
+      0,
+      3
+    ],
+    "positions": [
+      [
+        88,
+        124
+      ],
+      [
+        228,
+        84
+      ]
+    ],
+    "background": [
+      41,
+      30,
+      63
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "validation-000",
+    "split": "validation",
+    "objects": [
+      "triangle",
+      "square"
+    ],
+    "colors": [
+      2,
+      0
+    ],
+    "positions": [
+      [
+        96,
+        102
+      ],
+      [
+        231,
+        138
+      ]
+    ],
+    "background": [
+      37,
+      59,
+      64
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "validation-001",
+    "split": "validation",
+    "objects": [
+      "circle",
+      "star"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        95,
+        96
+      ],
+      [
+        227,
+        91
+      ]
+    ],
+    "background": [
+      62,
+      30,
+      64
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "validation-002",
+    "split": "validation",
+    "objects": [
+      "square",
+      "triangle"
+    ],
+    "colors": [
+      1,
+      2
+    ],
+    "positions": [
+      [
+        93,
+        84
+      ],
+      [
+        222,
+        110
+      ]
+    ],
+    "background": [
+      42,
+      59,
+      20
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "validation-003",
+    "split": "validation",
+    "objects": [
+      "hexagon",
+      "triangle"
+    ],
+    "colors": [
+      2,
+      0
+    ],
+    "positions": [
+      [
+        103,
+        85
+      ],
+      [
+        214,
+        91
+      ]
+    ],
+    "background": [
+      46,
+      55,
+      51
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      0,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "validation-004",
+    "split": "validation",
+    "objects": [
+      "square",
+      "diamond"
+    ],
+    "colors": [
+      2,
+      1
+    ],
+    "positions": [
+      [
+        82,
+        103
+      ],
+      [
+        215,
+        105
+      ]
+    ],
+    "background": [
+      20,
+      20,
+      25
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      2,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "validation-005",
+    "split": "validation",
+    "objects": [
+      "square",
+      "diamond"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        95,
+        121
+      ],
+      [
+        228,
+        115
+      ]
+    ],
+    "background": [
+      25,
+      27,
+      47
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "validation-006",
+    "split": "validation",
+    "objects": [
+      "star",
+      "square"
+    ],
+    "colors": [
+      2,
+      1
+    ],
+    "positions": [
+      [
+        96,
+        125
+      ],
+      [
+        236,
+        97
+      ]
+    ],
+    "background": [
+      40,
+      41,
+      20
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      0,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "validation-007",
+    "split": "validation",
+    "objects": [
+      "square",
+      "hexagon"
+    ],
+    "colors": [
+      3,
+      2
+    ],
+    "positions": [
+      [
+        83,
+        102
+      ],
+      [
+        221,
+        90
+      ]
+    ],
+    "background": [
+      33,
+      41,
+      31
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "validation-008",
+    "split": "validation",
+    "objects": [
+      "triangle",
+      "circle"
+    ],
+    "colors": [
+      2,
+      1
+    ],
+    "positions": [
+      [
+        101,
+        107
+      ],
+      [
+        236,
+        116
+      ]
+    ],
+    "background": [
+      49,
+      35,
+      41
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "validation-009",
+    "split": "validation",
+    "objects": [
+      "square",
+      "hexagon"
+    ],
+    "colors": [
+      2,
+      1
+    ],
+    "positions": [
+      [
+        101,
+        136
+      ],
+      [
+        230,
+        125
+      ]
+    ],
+    "background": [
+      18,
+      30,
+      25
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "validation-010",
+    "split": "validation",
+    "objects": [
+      "triangle",
+      "circle"
+    ],
+    "colors": [
+      3,
+      0
+    ],
+    "positions": [
+      [
+        92,
+        102
+      ],
+      [
+        218,
+        129
+      ]
+    ],
+    "background": [
+      40,
+      30,
+      35
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "validation-011",
+    "split": "validation",
+    "objects": [
+      "star",
+      "hexagon"
+    ],
+    "colors": [
+      2,
+      1
+    ],
+    "positions": [
+      [
+        92,
+        122
+      ],
+      [
+        233,
+        91
+      ]
+    ],
+    "background": [
+      55,
+      19,
+      46
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "validation-012",
+    "split": "validation",
+    "objects": [
+      "triangle",
+      "hexagon"
+    ],
+    "colors": [
+      0,
+      3
+    ],
+    "positions": [
+      [
+        100,
+        101
+      ],
+      [
+        218,
+        109
+      ]
+    ],
+    "background": [
+      31,
+      26,
+      61
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "validation-013",
+    "split": "validation",
+    "objects": [
+      "triangle",
+      "star"
+    ],
+    "colors": [
+      0,
+      3
+    ],
+    "positions": [
+      [
+        88,
+        130
+      ],
+      [
+        220,
+        97
+      ]
+    ],
+    "background": [
+      25,
+      50,
+      29
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      2,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "validation-014",
+    "split": "validation",
+    "objects": [
+      "hexagon",
+      "diamond"
+    ],
+    "colors": [
+      2,
+      1
+    ],
+    "positions": [
+      [
+        100,
+        106
+      ],
+      [
+        223,
+        100
+      ]
+    ],
+    "background": [
+      25,
+      22,
+      42
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      0,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "validation-015",
+    "split": "validation",
+    "objects": [
+      "hexagon",
+      "circle"
+    ],
+    "colors": [
+      1,
+      0
+    ],
+    "positions": [
+      [
+        91,
+        90
+      ],
+      [
+        237,
+        91
+      ]
+    ],
+    "background": [
+      60,
+      22,
+      37
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "validation-016",
+    "split": "validation",
+    "objects": [
+      "triangle",
+      "diamond"
+    ],
+    "colors": [
+      3,
+      2
+    ],
+    "positions": [
+      [
+        102,
+        117
+      ],
+      [
+        231,
+        89
+      ]
+    ],
+    "background": [
+      57,
+      45,
+      52
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "validation-017",
+    "split": "validation",
+    "objects": [
+      "triangle",
+      "star"
+    ],
+    "colors": [
+      2,
+      0
+    ],
+    "positions": [
+      [
+        101,
+        86
+      ],
+      [
+        229,
+        128
+      ]
+    ],
+    "background": [
+      41,
+      40,
+      52
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "validation-018",
+    "split": "validation",
+    "objects": [
+      "triangle",
+      "diamond"
+    ],
+    "colors": [
+      2,
+      0
+    ],
+    "positions": [
+      [
+        92,
+        137
+      ],
+      [
+        221,
+        129
+      ]
+    ],
+    "background": [
+      20,
+      24,
+      20
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      2,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "validation-019",
+    "split": "validation",
+    "objects": [
+      "circle",
+      "diamond"
+    ],
+    "colors": [
+      3,
+      0
+    ],
+    "positions": [
+      [
+        82,
+        128
+      ],
+      [
+        224,
+        139
+      ]
+    ],
+    "background": [
+      61,
+      48,
+      31
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      2,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "validation-020",
+    "split": "validation",
+    "objects": [
+      "triangle",
+      "circle"
+    ],
+    "colors": [
+      3,
+      0
+    ],
+    "positions": [
+      [
+        91,
+        85
+      ],
+      [
+        236,
+        107
+      ]
+    ],
+    "background": [
+      28,
+      36,
+      36
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      2,
+      1
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "validation-021",
+    "split": "validation",
+    "objects": [
+      "star",
+      "triangle"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        105,
+        133
+      ],
+      [
+        226,
+        104
+      ]
+    ],
+    "background": [
+      41,
+      29,
+      53
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "validation-022",
+    "split": "validation",
+    "objects": [
+      "triangle",
+      "diamond"
+    ],
+    "colors": [
+      0,
+      2
+    ],
+    "positions": [
+      [
+        84,
+        114
+      ],
+      [
+        220,
+        120
+      ]
+    ],
+    "background": [
+      38,
+      54,
+      27
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "validation-023",
+    "split": "validation",
+    "objects": [
+      "star",
+      "circle"
+    ],
+    "colors": [
+      0,
+      1
+    ],
+    "positions": [
+      [
+        103,
+        111
+      ],
+      [
+        226,
+        103
+      ]
+    ],
+    "background": [
+      26,
+      61,
+      27
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      2,
+      1
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-000",
+    "split": "test",
+    "objects": [
+      "hexagon",
+      "square"
+    ],
+    "colors": [
+      1,
+      3
+    ],
+    "positions": [
+      [
+        93,
+        90
+      ],
+      [
+        214,
+        123
+      ]
+    ],
+    "background": [
+      41,
+      39,
+      63
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-001",
+    "split": "test",
+    "objects": [
+      "circle",
+      "square"
+    ],
+    "colors": [
+      1,
+      0
+    ],
+    "positions": [
+      [
+        93,
+        140
+      ],
+      [
+        229,
+        101
+      ]
+    ],
+    "background": [
+      48,
+      45,
+      26
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-002",
+    "split": "test",
+    "objects": [
+      "star",
+      "triangle"
+    ],
+    "colors": [
+      3,
+      1
+    ],
+    "positions": [
+      [
+        101,
+        85
+      ],
+      [
+        226,
+        115
+      ]
+    ],
+    "background": [
+      49,
+      30,
+      57
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-003",
+    "split": "test",
+    "objects": [
+      "diamond",
+      "square"
+    ],
+    "colors": [
+      3,
+      2
+    ],
+    "positions": [
+      [
+        87,
+        110
+      ],
+      [
+        226,
+        98
+      ]
+    ],
+    "background": [
+      23,
+      62,
+      35
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      1
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-004",
+    "split": "test",
+    "objects": [
+      "hexagon",
+      "triangle"
+    ],
+    "colors": [
+      3,
+      2
+    ],
+    "positions": [
+      [
+        87,
+        123
+      ],
+      [
+        218,
+        105
+      ]
+    ],
+    "background": [
+      44,
+      24,
+      64
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-005",
+    "split": "test",
+    "objects": [
+      "triangle",
+      "diamond"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        85,
+        110
+      ],
+      [
+        229,
+        133
+      ]
+    ],
+    "background": [
+      56,
+      34,
+      47
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      2,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-006",
+    "split": "test",
+    "objects": [
+      "square",
+      "hexagon"
+    ],
+    "colors": [
+      1,
+      3
+    ],
+    "positions": [
+      [
+        97,
+        85
+      ],
+      [
+        228,
+        137
+      ]
+    ],
+    "background": [
+      37,
+      59,
+      23
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      1,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-007",
+    "split": "test",
+    "objects": [
+      "circle",
+      "hexagon"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        98,
+        119
+      ],
+      [
+        227,
+        106
+      ]
+    ],
+    "background": [
+      42,
+      21,
+      56
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-008",
+    "split": "test",
+    "objects": [
+      "diamond",
+      "triangle"
+    ],
+    "colors": [
+      3,
+      1
+    ],
+    "positions": [
+      [
+        86,
+        109
+      ],
+      [
+        216,
+        131
+      ]
+    ],
+    "background": [
+      20,
+      25,
+      36
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      0,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-009",
+    "split": "test",
+    "objects": [
+      "hexagon",
+      "square"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        92,
+        97
+      ],
+      [
+        235,
+        93
+      ]
+    ],
+    "background": [
+      46,
+      61,
+      52
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      1,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-010",
+    "split": "test",
+    "objects": [
+      "square",
+      "triangle"
+    ],
+    "colors": [
+      0,
+      2
+    ],
+    "positions": [
+      [
+        102,
+        117
+      ],
+      [
+        223,
+        117
+      ]
+    ],
+    "background": [
+      35,
+      64,
+      43
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-011",
+    "split": "test",
+    "objects": [
+      "circle",
+      "triangle"
+    ],
+    "colors": [
+      1,
+      2
+    ],
+    "positions": [
+      [
+        96,
+        134
+      ],
+      [
+        235,
+        104
+      ]
+    ],
+    "background": [
+      38,
+      28,
+      42
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-012",
+    "split": "test",
+    "objects": [
+      "star",
+      "triangle"
+    ],
+    "colors": [
+      3,
+      2
+    ],
+    "positions": [
+      [
+        88,
+        134
+      ],
+      [
+        222,
+        112
+      ]
+    ],
+    "background": [
+      34,
+      40,
+      64
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-013",
+    "split": "test",
+    "objects": [
+      "star",
+      "diamond"
+    ],
+    "colors": [
+      1,
+      2
+    ],
+    "positions": [
+      [
+        93,
+        93
+      ],
+      [
+        229,
+        119
+      ]
+    ],
+    "background": [
+      22,
+      40,
+      46
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      2,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-014",
+    "split": "test",
+    "objects": [
+      "diamond",
+      "square"
+    ],
+    "colors": [
+      1,
+      2
+    ],
+    "positions": [
+      [
+        99,
+        104
+      ],
+      [
+        220,
+        118
+      ]
+    ],
+    "background": [
+      29,
+      57,
+      46
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-015",
+    "split": "test",
+    "objects": [
+      "triangle",
+      "diamond"
+    ],
+    "colors": [
+      1,
+      2
+    ],
+    "positions": [
+      [
+        84,
+        136
+      ],
+      [
+        220,
+        103
+      ]
+    ],
+    "background": [
+      39,
+      44,
+      64
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      1,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-016",
+    "split": "test",
+    "objects": [
+      "triangle",
+      "diamond"
+    ],
+    "colors": [
+      2,
+      1
+    ],
+    "positions": [
+      [
+        99,
+        124
+      ],
+      [
+        214,
+        93
+      ]
+    ],
+    "background": [
+      36,
+      30,
+      46
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      2,
+      1
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-017",
+    "split": "test",
+    "objects": [
+      "triangle",
+      "square"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        84,
+        141
+      ],
+      [
+        236,
+        86
+      ]
+    ],
+    "background": [
+      37,
+      56,
+      34
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-018",
+    "split": "test",
+    "objects": [
+      "diamond",
+      "circle"
+    ],
+    "colors": [
+      0,
+      1
+    ],
+    "positions": [
+      [
+        90,
+        113
+      ],
+      [
+        224,
+        126
+      ]
+    ],
+    "background": [
+      57,
+      20,
+      64
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-019",
+    "split": "test",
+    "objects": [
+      "star",
+      "hexagon"
+    ],
+    "colors": [
+      0,
+      1
+    ],
+    "positions": [
+      [
+        91,
+        115
+      ],
+      [
+        231,
+        141
+      ]
+    ],
+    "background": [
+      43,
+      62,
+      57
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-020",
+    "split": "test",
+    "objects": [
+      "triangle",
+      "hexagon"
+    ],
+    "colors": [
+      2,
+      0
+    ],
+    "positions": [
+      [
+        91,
+        125
+      ],
+      [
+        237,
+        135
+      ]
+    ],
+    "background": [
+      55,
+      64,
+      29
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      2,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-021",
+    "split": "test",
+    "objects": [
+      "triangle",
+      "square"
+    ],
+    "colors": [
+      1,
+      2
+    ],
+    "positions": [
+      [
+        91,
+        118
+      ],
+      [
+        217,
+        125
+      ]
+    ],
+    "background": [
+      22,
+      25,
+      38
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      2,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-022",
+    "split": "test",
+    "objects": [
+      "square",
+      "hexagon"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        105,
+        127
+      ],
+      [
+        219,
+        87
+      ]
+    ],
+    "background": [
+      21,
+      30,
+      63
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-023",
+    "split": "test",
+    "objects": [
+      "star",
+      "hexagon"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        85,
+        130
+      ],
+      [
+        234,
+        118
+      ]
+    ],
+    "background": [
+      38,
+      49,
+      50
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      2,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-024",
+    "split": "test",
+    "objects": [
+      "triangle",
+      "circle"
+    ],
+    "colors": [
+      1,
+      2
+    ],
+    "positions": [
+      [
+        97,
+        108
+      ],
+      [
+        235,
+        121
+      ]
+    ],
+    "background": [
+      60,
+      50,
+      37
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-025",
+    "split": "test",
+    "objects": [
+      "square",
+      "star"
+    ],
+    "colors": [
+      3,
+      0
+    ],
+    "positions": [
+      [
+        104,
+        124
+      ],
+      [
+        235,
+        103
+      ]
+    ],
+    "background": [
+      30,
+      29,
+      30
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-026",
+    "split": "test",
+    "objects": [
+      "circle",
+      "triangle"
+    ],
+    "colors": [
+      3,
+      2
+    ],
+    "positions": [
+      [
+        95,
+        127
+      ],
+      [
+        236,
+        93
+      ]
+    ],
+    "background": [
+      39,
+      22,
+      56
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-027",
+    "split": "test",
+    "objects": [
+      "diamond",
+      "star"
+    ],
+    "colors": [
+      1,
+      0
+    ],
+    "positions": [
+      [
+        92,
+        139
+      ],
+      [
+        234,
+        122
+      ]
+    ],
+    "background": [
+      52,
+      60,
+      28
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      2,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-028",
+    "split": "test",
+    "objects": [
+      "diamond",
+      "star"
+    ],
+    "colors": [
+      1,
+      2
+    ],
+    "positions": [
+      [
+        93,
+        95
+      ],
+      [
+        225,
+        130
+      ]
+    ],
+    "background": [
+      31,
+      40,
+      22
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-029",
+    "split": "test",
+    "objects": [
+      "star",
+      "square"
+    ],
+    "colors": [
+      1,
+      0
+    ],
+    "positions": [
+      [
+        96,
+        107
+      ],
+      [
+        226,
+        102
+      ]
+    ],
+    "background": [
+      29,
+      46,
+      56
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      2,
+      2
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-030",
+    "split": "test",
+    "objects": [
+      "diamond",
+      "square"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        101,
+        113
+      ],
+      [
+        233,
+        89
+      ]
+    ],
+    "background": [
+      62,
+      31,
+      53
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-031",
+    "split": "test",
+    "objects": [
+      "circle",
+      "hexagon"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        93,
+        97
+      ],
+      [
+        234,
+        125
+      ]
+    ],
+    "background": [
+      59,
+      21,
+      47
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      1,
+      1
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-032",
+    "split": "test",
+    "objects": [
+      "triangle",
+      "star"
+    ],
+    "colors": [
+      3,
+      0
+    ],
+    "positions": [
+      [
+        97,
+        125
+      ],
+      [
+        216,
+        137
+      ]
+    ],
+    "background": [
+      50,
+      59,
+      45
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-033",
+    "split": "test",
+    "objects": [
+      "square",
+      "star"
+    ],
+    "colors": [
+      0,
+      2
+    ],
+    "positions": [
+      [
+        103,
+        120
+      ],
+      [
+        219,
+        133
+      ]
+    ],
+    "background": [
+      25,
+      50,
+      30
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      1,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-034",
+    "split": "test",
+    "objects": [
+      "star",
+      "circle"
+    ],
+    "colors": [
+      1,
+      2
+    ],
+    "positions": [
+      [
+        87,
+        88
+      ],
+      [
+        223,
+        109
+      ]
+    ],
+    "background": [
+      60,
+      64,
+      64
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      2,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-035",
+    "split": "test",
+    "objects": [
+      "star",
+      "square"
+    ],
+    "colors": [
+      0,
+      3
+    ],
+    "positions": [
+      [
+        96,
+        110
+      ],
+      [
+        237,
+        88
+      ]
+    ],
+    "background": [
+      38,
+      21,
+      55
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      2,
+      1
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-036",
+    "split": "test",
+    "objects": [
+      "diamond",
+      "circle"
+    ],
+    "colors": [
+      2,
+      3
+    ],
+    "positions": [
+      [
+        95,
+        103
+      ],
+      [
+        219,
+        122
+      ]
+    ],
+    "background": [
+      55,
+      46,
+      53
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      1,
+      1
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-037",
+    "split": "test",
+    "objects": [
+      "hexagon",
+      "star"
+    ],
+    "colors": [
+      2,
+      0
+    ],
+    "positions": [
+      [
+        100,
+        113
+      ],
+      [
+        225,
+        96
+      ]
+    ],
+    "background": [
+      38,
+      29,
+      56
+    ],
+    "axes": [
+      0,
+      0
+    ],
+    "sign": [
+      1,
+      -1
+    ],
+    "timing": [
+      0,
+      1
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-038",
+    "split": "test",
+    "objects": [
+      "triangle",
+      "square"
+    ],
+    "colors": [
+      3,
+      1
+    ],
+    "positions": [
+      [
+        95,
+        113
+      ],
+      [
+        223,
+        125
+      ]
+    ],
+    "background": [
+      27,
+      45,
+      62
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 1
+  },
+  {
+    "id": "test-039",
+    "split": "test",
+    "objects": [
+      "diamond",
+      "square"
+    ],
+    "colors": [
+      3,
+      2
+    ],
+    "positions": [
+      [
+        83,
+        109
+      ],
+      [
+        217,
+        117
+      ]
+    ],
+    "background": [
+      35,
+      43,
+      39
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-040",
+    "split": "test",
+    "objects": [
+      "circle",
+      "square"
+    ],
+    "colors": [
+      3,
+      1
+    ],
+    "positions": [
+      [
+        98,
+        105
+      ],
+      [
+        221,
+        95
+      ]
+    ],
+    "background": [
+      52,
+      21,
+      46
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-041",
+    "split": "test",
+    "objects": [
+      "triangle",
+      "hexagon"
+    ],
+    "colors": [
+      3,
+      2
+    ],
+    "positions": [
+      [
+        89,
+        100
+      ],
+      [
+        228,
+        136
+      ]
+    ],
+    "background": [
+      45,
+      47,
+      46
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      0,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-042",
+    "split": "test",
+    "objects": [
+      "triangle",
+      "square"
+    ],
+    "colors": [
+      1,
+      0
+    ],
+    "positions": [
+      [
+        98,
+        98
+      ],
+      [
+        237,
+        83
+      ]
+    ],
+    "background": [
+      51,
+      34,
+      42
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "timing": [
+      1,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-043",
+    "split": "test",
+    "objects": [
+      "diamond",
+      "triangle"
+    ],
+    "colors": [
+      3,
+      1
+    ],
+    "positions": [
+      [
+        85,
+        100
+      ],
+      [
+        235,
+        137
+      ]
+    ],
+    "background": [
+      43,
+      47,
+      58
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      2,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-044",
+    "split": "test",
+    "objects": [
+      "triangle",
+      "square"
+    ],
+    "colors": [
+      3,
+      2
+    ],
+    "positions": [
+      [
+        103,
+        85
+      ],
+      [
+        217,
+        114
+      ]
+    ],
+    "background": [
+      20,
+      62,
+      21
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      2,
+      1
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-045",
+    "split": "test",
+    "objects": [
+      "square",
+      "hexagon"
+    ],
+    "colors": [
+      0,
+      3
+    ],
+    "positions": [
+      [
+        98,
+        87
+      ],
+      [
+        215,
+        136
+      ]
+    ],
+    "background": [
+      60,
+      25,
+      18
+    ],
+    "axes": [
+      0,
+      1
+    ],
+    "sign": [
+      -1,
+      -1
+    ],
+    "timing": [
+      2,
+      0
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-046",
+    "split": "test",
+    "objects": [
+      "circle",
+      "star"
+    ],
+    "colors": [
+      0,
+      1
+    ],
+    "positions": [
+      [
+        87,
+        128
+      ],
+      [
+        225,
+        89
+      ]
+    ],
+    "background": [
+      21,
+      50,
+      61
+    ],
+    "axes": [
+      1,
+      1
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      2
+    ],
+    "foreground_first": 0
+  },
+  {
+    "id": "test-047",
+    "split": "test",
+    "objects": [
+      "hexagon",
+      "star"
+    ],
+    "colors": [
+      3,
+      0
+    ],
+    "positions": [
+      [
+        93,
+        86
+      ],
+      [
+        217,
+        96
+      ]
+    ],
+    "background": [
+      62,
+      49,
+      26
+    ],
+    "axes": [
+      1,
+      0
+    ],
+    "sign": [
+      1,
+      1
+    ],
+    "timing": [
+      1,
+      1
+    ],
+    "foreground_first": 1
+  }
+]

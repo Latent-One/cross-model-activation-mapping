@@ -1,0 +1,30 @@
+{
+  "models": {
+    "qwen": [
+      "Qwen/Qwen3-VL-8B-Instruct",
+      "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b"
+    ],
+    "internvl": [
+      "OpenGVLab/InternVL3_5-8B-HF",
+      "741a7d03020411e666c6109218ab71e08151ef86"
+    ]
+  },
+  "manifest_sha256": "7ca49a459f2f4be08f6bf6be9099fdf48c8afe6b5afa758b035bb7c7d426d574",
+  "source": {
+    "maps.py": "a25a6d369a57b51a55d7febd848c2a812e183ee50dc6e04ed93242e600b11ad4",
+    "data.py": "42838eb4798258b3233b9412865b71b3577407b35bda6f2c8b143172375770e8",
+    "__init__.py": "d3dc160a8c1c65546d2b635e71f28d8a991e94fa5f0f99a826c29f08a4a3d746",
+    "__main__.py": "04cf09ba278e57d9e5814ec2f1a867e3a1cde3b2f69c31320cdf6445561d5332",
+    "model.py": "a88ad128ede66d8afb764e7045f3e1ef270dc2f914e520cbb69d2e8d537bf1c3",
+    "parcel_transfer.py": "c24f494d880750ca4a1d2562bc51759c6cb35d00a4e70a06c22e5b6f027ab2f4",
+    "video_baseline.py": "b929d35fd6b802ceecb44f339cb9dcf4c92e80f485a6729aa0d4cc5d99482e7a",
+    "transfer_math.py": "c8c8100b45c22486e5a219f45f910a199605b963f3459647be88bda9b1257df5"
+  },
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.12.1",
+    "numpy": "2.5.5",
+    "pot": "0.9.6.post1"
+  },
+  "device": "NVIDIA GB10"
+}
