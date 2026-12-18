@@ -96,6 +96,15 @@ To recount the World Heritage runs by first line:
 python analysis/count_by_meaning.py
 ```
 
+## Video models: Qwen3-VL-8B and InternVL3.5-8B
+
+We also tried the idea on two video models. They watch synthetic clips where two objects move one after the other and answer which one moved first. Every clip has a twin with the same frames and the two moves in the opposite order.
+
+- [Dec 17](reports/2026-12-17-video-event-order-swaps.md): after layer 27, a rotation-and-scale map from Qwen's hidden state to InternVL's told each of 96 new clips from its twin, once we removed what changes with the scene and the answer letter. Swapping InternVL's own twin state into the last prompt token changed 1 of 62 answers after layer 27 and 57 of 62 after layer 35.
+- [Dec 18](reports/2026-12-18-video-model-transfer.md): moving InternVL's state halfway toward Qwen's mapped state fixed 14 of the 20 clips only Qwen got right, and broke none of InternVL's 169 right answers. A nudge that only points toward Qwen's letter, A or B, fixed 18 of the 20.
+
+The code is in `experiments/video_event_order`, and the run files are in `results/video_event_order`.
+
 Data terms and attribution are in [`DATA_SOURCES.md`](DATA_SOURCES.md), and file hashes are in `SHA256SUMS`.
 
 ## Provenance

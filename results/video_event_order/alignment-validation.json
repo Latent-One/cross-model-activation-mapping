@@ -1,0 +1,35 @@
+{
+  "procrustes_effective_rank": 319,
+  "pca_ranks": [
+    24,
+    24
+  ],
+  "timing_decoder_mse": [
+    0.00974163319915533,
+    0.012697498314082623
+  ],
+  "constant_timing_mse": 0.050492655485868454,
+  "distance_correlation": {
+    "raw_euclidean": 0.272335472717248,
+    "pca_euclidean": 0.2778567395212648,
+    "task_pullback": 0.6770323486771606
+  },
+  "fit_correspondences": {
+    "euclidean_ldd": 1,
+    "euclidean_fgw": 2,
+    "pullback_ldd": 3,
+    "pullback_fgw": 2
+  },
+  "refined_assignments": 0,
+  "validation_retrieval": {
+    "procrustes": 26,
+    "ridge": 24,
+    "paired_nonlinear": 16,
+    "paired_pullback": 15,
+    "euclidean_ldd": 1,
+    "euclidean_fgw": 0,
+    "pullback_ldd": 1,
+    "pullback_fgw": 1,
+    "pullback_fgw_refined": 1
+  }
+}
