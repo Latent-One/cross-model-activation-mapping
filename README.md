@@ -1,9 +1,10 @@
 # Cross-model activation mapping
 
-This repo holds two small studies built on [Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) from Hazy Research. Plato's Key rotates and scales one model's hidden state for a subject into another model's space and swaps it in. Across their 20 model pairs, the receiving model then answered with the first model's fact in a median of 41% of cases.
+This repo holds three small studies built on [Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) from Hazy Research. Plato's Key rotates and scales one model's hidden state for a subject into another model's space and swaps it in. Across their 20 model pairs, the receiving model then answered with the first model's fact in a median of 41% of cases.
 
 - **[Text models](#text-models-qwen3-8b-base-and-qwen3-17b-base) (Dec 8 to 11):** can Qwen3-8B-Base's hidden state predict a fix that makes Qwen3-1.7B-Base answer its own country questions correctly, and does that fix beat a single fix used on every question? So far, a single fix did about as well each time, and we haven't seen the 8B's state add anything we could measure.
 - **[Video models](#video-models-qwen3-vl-8b-and-internvl35-8b) (Dec 17 and 18):** do Qwen3-VL-8B and InternVL3.5-8B keep the same record of which object moved first in a clip, and can Qwen's state fix InternVL's answers? Their states line up on the order, and moving Qwen's state into InternVL fixed 14 of the 20 clips only Qwen got right. A nudge that carried only Qwen's answer letter fixed 18, so what crossed over was mostly the letter.
+- **[Cyber reports](#cyber-reports-zero-cool-mini-and-qwen3-06b) (Dec 21):** can a frozen map from Zero-Cool-Mini's hidden state make Qwen3-0.6B answer held-out threat-report questions? On 44 questions the map scored 34 and Qwen reading the report scored 22. A control that carries only Zero-Cool's letter scored 36, so the harness decision is inconclusive.
 
 ## Text models: Qwen3-8B-Base and Qwen3-1.7B-Base
 
@@ -77,15 +78,26 @@ So the two models' states line up on what happened, but what crossed between the
 
 The code is in `experiments/video_event_order`, and the run files are in `results/video_event_order`.
 
+## Cyber reports: Zero-Cool-Mini and Qwen3-0.6B
+
+We fit one rotate-and-scale map from Zero-Cool-Mini block 21 to Qwen3-0.6B block 24 on 53 CrowdStrike questions, then froze it. On 44 later questions from CISA and IC3, writing the mapped state into report-free Qwen scored 34 of 44. Qwen reading the report scored 22, Qwen without the report scored 13, and Zero-Cool scored 36. The letter-only control also scored 36, and the map was right on no question Zero-Cool missed. The harness marks that panel inconclusive.
+
+A separate 25-question CrowdStrike panel scored 18 for the map and 19 for both Zero-Cool and the letter. It is not added to the 44. The write-up, the score files, the last-token states, and the frozen map are in the [Dec 21 report](reports/2026-12-21-eidos-cyber-report-transfer-heldout.md). Source PDFs and question text stay out of the repo. Recount with:
+
+```bash
+python experiments/cyber_report_transfer/recount.py
+```
+
 ## Repo layout
 
 - `reports/` has one write-up per step, with the setup, the rule for success fixed before each run, and the limits.
-- `results/` has the raw JSON Lines output of each text run. Two stopped first attempts are kept as separate records. `results/video_event_order/` has the video run's JSON files.
+- `results/` has the raw JSON Lines output of each text run. Two stopped first attempts are kept as separate records. `results/video_event_order/` has the video run's JSON files. `results/cyber_report_transfer/` has the cyber-report score files, last-token states, and the frozen map.
 - `harness/` has the text study's scripts as executed, their helper modules, the frozen inputs and a fetcher for the LRE files.
 - `analysis/` has the text study's first-line recount.
 - `experiments/video_event_order/` has the video study's code as run, its tests, and the scripts that export and recount its numbers.
+- `experiments/cyber_report_transfer/` has the recount for the Zero-Cool to Qwen3-0.6B report. The producing model code stays in the Eidos repository.
 
-Model weights and activation captures aren't included. The harness expects the pinned Hugging Face snapshots and the earlier frozen activation captures on a local CUDA machine.
+Model weights aren't included. The text and video activation captures aren't included either. The cyber-report study does include its last-token states and the frozen map, because those files are the readings the report counts. The harness expects the pinned Hugging Face snapshots and the earlier frozen activation captures on a local CUDA machine.
 
 ## Run it
 
@@ -119,12 +131,19 @@ For the video study, see [`experiments/video_event_order/README.md`](experiments
 python experiments/video_event_order/analysis/recount.py
 ```
 
+For the cyber-report study, NumPy is enough:
+
+```bash
+python experiments/cyber_report_transfer/recount.py
+```
+
 Data terms and attribution are in [`DATA_SOURCES.md`](DATA_SOURCES.md), and file hashes are in `SHA256SUMS`.
 
 ## Provenance
 
 - Text models: Qwen3-8B-Base revision `49e3418fbbbca6ecbdf9608b4d22e5a407081db4`, and Qwen3-1.7B-Base revision `ea980cb0a6c2ae4b936e82123acc929f1cec04c1`.
 - Video models: Qwen/Qwen3-VL-8B-Instruct revision `0c351dd01ed87e9c1b53cbc748cba10e6187ff3b`, and OpenGVLab/InternVL3_5-8B-HF revision `741a7d03020411e666c6109218ab71e08151ef86`.
+- Cyber-report models: Blackfrost-AI/Zero-Cool-Mini revision `4e633872bc158a4d76b083ce7ec6d105ea9318f337a2be114ef23a61d368191e`, and Qwen/Qwen3-0.6B revision `c1899de289a04d12100db370d81485cdf75e47ca`. Held-out plan SHA-256 `23c0e73509476bfcf29dafa195ce2f1c36c895dbeaad682c6c751c1766e56896`. Frozen map SHA-256 `591eb7bd5f400b52b18b634b0a77ae6a6946cde8df567c940231eab84ae0b56e`.
 - LRE Relations data revision: `1b9ec3cf2b8368e42bde7e80fcef384312a6ec07`.
 - UNESCO snapshot SHA-256: `75a318ffbcde03ed5298d389e08e4cee92abd3a0c632bf3f60e695ab15ca1842`.
 - Earlier 96-site donor-contribution report SHA-256: `095eb41270abfbcb8373460884462e158c545ea174fd6f4d0b96739b5693d019`.

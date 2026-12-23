@@ -1,0 +1,102 @@
+{
+  "n": 53,
+  "groups": 5,
+  "correct": {
+    "full": 19,
+    "bare": 13,
+    "scrambled": 12,
+    "shuffled_report": 12,
+    "random_101": 14,
+    "random_211": 13,
+    "24/residual/decision": 19
+  },
+  "selected": "24/residual/decision",
+  "vs": {
+    "full": {
+      "fixed": 0,
+      "broken": 0,
+      "net": 0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "bare": {
+      "fixed": 11,
+      "broken": 5,
+      "net": 6,
+      "interval_95": [
+        -0.02127659574468085,
+        0.2608695652173913
+      ]
+    },
+    "scrambled": {
+      "fixed": 12,
+      "broken": 5,
+      "net": 7,
+      "interval_95": [
+        -0.0196078431372549,
+        0.28846153846153844
+      ]
+    },
+    "shuffled_report": {
+      "fixed": 12,
+      "broken": 5,
+      "net": 7,
+      "interval_95": [
+        -0.0196078431372549,
+        0.28846153846153844
+      ]
+    },
+    "random_101": {
+      "fixed": 10,
+      "broken": 5,
+      "net": 5,
+      "interval_95": [
+        -0.02127659574468085,
+        0.20408163265306123
+      ]
+    },
+    "random_211": {
+      "fixed": 11,
+      "broken": 5,
+      "net": 6,
+      "interval_95": [
+        -0.02127659574468085,
+        0.2608695652173913
+      ]
+    }
+  },
+  "mean_worst_order_margin": {
+    "full": -1.5047169811320755,
+    "bare": -3.268867924528302,
+    "scrambled": -3.4056603773584904,
+    "shuffled_report": -3.4693396226415096,
+    "random_101": -3.1839622641509435,
+    "random_211": -3.188679245283019,
+    "24/residual/decision": -1.6108490566037736
+  },
+  "opportunities": 11,
+  "recovered": {
+    "full": 11,
+    "bare": 0,
+    "scrambled": 2,
+    "shuffled_report": 2,
+    "random_101": 1,
+    "random_211": 0,
+    "24/residual/decision": 11
+  },
+  "reasons": [
+    "Report-level interval includes zero vs bare",
+    "Report-level interval includes zero vs scrambled",
+    "Report-level interval includes zero vs shuffled_report",
+    "Report-level interval includes zero vs random_101",
+    "Report-level interval includes zero vs random_211"
+  ],
+  "decision": "inconclusive",
+  "scope": "Qwen-native single-letter diagnostic only",
+  "test_scored": false,
+  "donor_loaded": false,
+  "plan": "35e3cf0486263c1b1ddf143585f6650571ec98adb654aa6bebb5e8e884ea6165",
+  "selection": "2d6890a9eec4f9e8578456f0336a329e25680b26f5ce075190b422794ffc7a70"
+}

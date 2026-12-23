@@ -1,0 +1,886 @@
+{
+  "note": "Publisher labels joined by question_id from the question index when this record was packed. Question text, options, and source PDFs are not stored here.",
+  "external": [
+    {
+      "qid": "FNzGiCSV",
+      "report": "221121",
+      "source": "IC3"
+    },
+    {
+      "qid": "5lf3SmfI",
+      "report": "231116",
+      "source": "IC3"
+    },
+    {
+      "qid": "E4iCm0Xw",
+      "report": "231116",
+      "source": "IC3"
+    },
+    {
+      "qid": "FymgpeQh",
+      "report": "231116",
+      "source": "IC3"
+    },
+    {
+      "qid": "NBcibhVN",
+      "report": "231116",
+      "source": "IC3"
+    },
+    {
+      "qid": "SOFRxmaE",
+      "report": "231116",
+      "source": "IC3"
+    },
+    {
+      "qid": "c7zg3FUx",
+      "report": "231116",
+      "source": "IC3"
+    },
+    {
+      "qid": "cEWH9T8g",
+      "report": "231116",
+      "source": "IC3"
+    },
+    {
+      "qid": "hzHmTq6p",
+      "report": "231116",
+      "source": "IC3"
+    },
+    {
+      "qid": "8DFCObug",
+      "report": "231213",
+      "source": "IC3"
+    },
+    {
+      "qid": "TFvPoYFC",
+      "report": "231213",
+      "source": "IC3"
+    },
+    {
+      "qid": "ud1dUiD8",
+      "report": "231213",
+      "source": "IC3"
+    },
+    {
+      "qid": "04CA69oM",
+      "report": "240215",
+      "source": "IC3"
+    },
+    {
+      "qid": "6upnkYph",
+      "report": "240215",
+      "source": "IC3"
+    },
+    {
+      "qid": "7BacF16y",
+      "report": "240215",
+      "source": "IC3"
+    },
+    {
+      "qid": "8tG8Ti52",
+      "report": "240215",
+      "source": "IC3"
+    },
+    {
+      "qid": "CLi0XMuH",
+      "report": "240215",
+      "source": "IC3"
+    },
+    {
+      "qid": "G8a0d96Q",
+      "report": "240215",
+      "source": "IC3"
+    },
+    {
+      "qid": "I23d7ZCR",
+      "report": "240215",
+      "source": "IC3"
+    },
+    {
+      "qid": "cCcH5zEc",
+      "report": "240215",
+      "source": "IC3"
+    },
+    {
+      "qid": "iz0mmrZ0",
+      "report": "240215",
+      "source": "IC3"
+    },
+    {
+      "qid": "l4iNqvlb",
+      "report": "240215",
+      "source": "IC3"
+    },
+    {
+      "qid": "ooJroNTy",
+      "report": "240215",
+      "source": "IC3"
+    },
+    {
+      "qid": "pUFWyeaL",
+      "report": "240215",
+      "source": "IC3"
+    },
+    {
+      "qid": "qU9NxVfr",
+      "report": "240215",
+      "source": "IC3"
+    },
+    {
+      "qid": "xYqXCSHf",
+      "report": "240215",
+      "source": "IC3"
+    },
+    {
+      "qid": "5wYWVgNH",
+      "report": "240828",
+      "source": "IC3"
+    },
+    {
+      "qid": "GgLVgKVz",
+      "report": "240828",
+      "source": "IC3"
+    },
+    {
+      "qid": "WHAvyZL7",
+      "report": "240828",
+      "source": "IC3"
+    },
+    {
+      "qid": "h3ARS2v3",
+      "report": "240828",
+      "source": "IC3"
+    },
+    {
+      "qid": "Uupw4Wgl",
+      "report": "adroxgh0st",
+      "source": "CISA"
+    },
+    {
+      "qid": "D4upQ56k",
+      "report": "alphv-blackcat",
+      "source": "CISA"
+    },
+    {
+      "qid": "FvJ4cKup",
+      "report": "dprk-espionage",
+      "source": "CISA"
+    },
+    {
+      "qid": "MMiQp8Wz",
+      "report": "iran-brute",
+      "source": "CISA"
+    },
+    {
+      "qid": "lxMB7b0J",
+      "report": "ivanti-vuln",
+      "source": "CISA"
+    },
+    {
+      "qid": "NAiYmoAf",
+      "report": "mar-10435108",
+      "source": "CISA"
+    },
+    {
+      "qid": "1Wxfe8nh",
+      "report": "mar-10443863",
+      "source": "CISA"
+    },
+    {
+      "qid": "26INGoVV",
+      "report": "mar-10443863",
+      "source": "CISA"
+    },
+    {
+      "qid": "mp4dPQHt",
+      "report": "mar-10443863",
+      "source": "CISA"
+    },
+    {
+      "qid": "rtJioFxi",
+      "report": "mar-10443863",
+      "source": "CISA"
+    },
+    {
+      "qid": "fLILCroL",
+      "report": "muddywater",
+      "source": "CISA"
+    },
+    {
+      "qid": "jAdga1eG",
+      "report": "muddywater",
+      "source": "CISA"
+    },
+    {
+      "qid": "mPzytTlZ",
+      "report": "muddywater",
+      "source": "CISA"
+    },
+    {
+      "qid": "GHeAcKFE",
+      "report": "svr-teamcity",
+      "source": "CISA"
+    }
+  ],
+  "crowdstrike": [
+    {
+      "qid": "8Yh4zmZg",
+      "report": "csit-23111",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "ASpQLNS4",
+      "report": "csit-23111",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "hOUBCgQw",
+      "report": "csit-23111",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "oOXYeYOO",
+      "report": "csit-23111",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "qS9B1xYH",
+      "report": "csit-23111",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "scj63X4g",
+      "report": "csit-23111",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "1WJy2en6",
+      "report": "csit-23333",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "3Rz4qWw0",
+      "report": "csit-23333",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "6Rz76Rin",
+      "report": "csit-23333",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "CirvNMck",
+      "report": "csit-23333",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "IIhiOCGu",
+      "report": "csit-23333",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "NwSZNssr",
+      "report": "csit-23333",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "OPl6kItr",
+      "report": "csit-23333",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "WOmfMYT9",
+      "report": "csit-23333",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "bhFgihbj",
+      "report": "csit-23333",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "o4cmRoKs",
+      "report": "csit-23333",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "pc2GGjiF",
+      "report": "csit-23333",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "vAsNXPnA",
+      "report": "csit-23333",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "wb4JSXCn",
+      "report": "csit-23333",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "ykZxi1xG",
+      "report": "csit-23333",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "GX6oRRvE",
+      "report": "doppelpaymer",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "aShpMPOO",
+      "report": "doppelpaymer",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "dWgWE1y2",
+      "report": "doppelpaymer",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "jzo8PKGr",
+      "report": "doppelpaymer",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "y40sPf3r",
+      "report": "doppelpaymer",
+      "source": "CrowdStrike"
+    }
+  ],
+  "fit": [
+    {
+      "qid": "0hnpUJdM",
+      "report": "alpha-spider",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "TtMkArfA",
+      "report": "alpha-spider",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "V6PWuw7n",
+      "report": "alpha-spider",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "ZR1E7BF0",
+      "report": "alpha-spider",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "ZeTSgyLj",
+      "report": "alpha-spider",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "ah6VYL2g",
+      "report": "alpha-spider",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "eFOG0Vr0",
+      "report": "alpha-spider",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "eizYz2M8",
+      "report": "alpha-spider",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "ujsvvO5Y",
+      "report": "alpha-spider",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "xeCu4N0j",
+      "report": "alpha-spider",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "z2naFpwb",
+      "report": "alpha-spider",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "1EZVFcnj",
+      "report": "csa-240065",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "5ETzu1oe",
+      "report": "csa-240065",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "6G5gj5of",
+      "report": "csa-240065",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "6HgyfZm5",
+      "report": "csa-240065",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "FhrbsLqP",
+      "report": "csa-240065",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "G1G9Mp6o",
+      "report": "csa-240065",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "G55Zw63G",
+      "report": "csa-240065",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "KtxLyMNw",
+      "report": "csa-240065",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "OLJlbXCZ",
+      "report": "csa-240065",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "Pb71MDTT",
+      "report": "csa-240065",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "Uik9mAGe",
+      "report": "csa-240065",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "dsTVLPI4",
+      "report": "csa-240065",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "qr8Pa4WU",
+      "report": "csa-240065",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "sl9aS2g0",
+      "report": "csa-240065",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "wdEvPH1F",
+      "report": "csa-240065",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "03FHQnkt",
+      "report": "csit-23234",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "0GF5Y0Yr",
+      "report": "csit-23234",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "51maG54u",
+      "report": "csit-23234",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "9vBd6whX",
+      "report": "csit-23234",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "G0lwxAmN",
+      "report": "csit-23234",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "M2Nm3xR9",
+      "report": "csit-23234",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "uaGYeWyB",
+      "report": "csit-23234",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "QRqBLQFH",
+      "report": "ow2022",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "WAlPbvx0",
+      "report": "ow2022",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "ZVSPAzQc",
+      "report": "ow2022",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "e2tibARd",
+      "report": "ow2022",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "xIC3hxe9",
+      "report": "ow2022",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "0p9kINFK",
+      "report": "partyticket",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "6NcFD4yP",
+      "report": "partyticket",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "92Rhv1PY",
+      "report": "partyticket",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "Dwaiomrq",
+      "report": "partyticket",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "NPaMKoQD",
+      "report": "partyticket",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "hRldMAmf",
+      "report": "partyticket",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "C7mCil9P",
+      "report": "prophet-weblogic",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "Jxbs9hxX",
+      "report": "prophet-weblogic",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "NKhg954Z",
+      "report": "prophet-weblogic",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "Yrdkg6dY",
+      "report": "prophet-weblogic",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "YzmE7u52",
+      "report": "prophet-weblogic",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "grYoVj6H",
+      "report": "prophet-weblogic",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "j2ZhZKqL",
+      "report": "prophet-weblogic",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "pOu1FNJW",
+      "report": "prophet-weblogic",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "waJu3VEO",
+      "report": "prophet-weblogic",
+      "source": "CrowdStrike"
+    }
+  ],
+  "validation": [
+    {
+      "qid": "1HnzT6yg",
+      "report": "csa-240445",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "7AIjcLzt",
+      "report": "csa-240445",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "9sXP1nb7",
+      "report": "csa-240445",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "A2ZgTSfw",
+      "report": "csa-240445",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "MUWYPcWd",
+      "report": "csa-240445",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "SgFZO7mW",
+      "report": "csa-240445",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "X6TZbVjR",
+      "report": "csa-240445",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "XMhkiDZK",
+      "report": "csa-240445",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "aOXwRuHY",
+      "report": "csa-240445",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "gM7GTrN4",
+      "report": "csa-240445",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "lzRNWTju",
+      "report": "csa-240445",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "nGZVsev3",
+      "report": "csa-240445",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "or0dqfQL",
+      "report": "csa-240445",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "pIiq6pXT",
+      "report": "csa-240445",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "rmS0AyK8",
+      "report": "csa-240445",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "uikB818Q",
+      "report": "csa-240445",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "08rIby57",
+      "report": "gtr2022",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "2xnHfm72",
+      "report": "gtr2022",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "6kpVFNWh",
+      "report": "gtr2022",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "II5W6fqS",
+      "report": "gtr2022",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "MrHRz1Wc",
+      "report": "gtr2022",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "R6nnl2U7",
+      "report": "gtr2022",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "UCN30PyQ",
+      "report": "gtr2022",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "bC6fn3Ee",
+      "report": "gtr2022",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "k3CEbNJv",
+      "report": "gtr2022",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "kqZaHzQx",
+      "report": "gtr2022",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "nEbQ5557",
+      "report": "gtr2022",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "wuaXtu5c",
+      "report": "gtr2022",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "yGoVwVNG",
+      "report": "gtr2022",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "2DIaERg8",
+      "report": "gtr2024",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "5ucZtx0l",
+      "report": "gtr2024",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "6d7SFBuY",
+      "report": "gtr2024",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "9HpL4jzk",
+      "report": "gtr2024",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "Exjd1rM0",
+      "report": "gtr2024",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "NonzbJXW",
+      "report": "gtr2024",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "qVQkqSBR",
+      "report": "gtr2024",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "1EcUUFWv",
+      "report": "sidoh-wizard",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "7vJHCv0B",
+      "report": "sidoh-wizard",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "QbapOLfH",
+      "report": "sidoh-wizard",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "gyZnxk8Y",
+      "report": "sidoh-wizard",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "hm8I8HAe",
+      "report": "sidoh-wizard",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "sYKo3k7a",
+      "report": "sidoh-wizard",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "CuW8wjhp",
+      "report": "thr2023",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "Dq0aZPD2",
+      "report": "thr2023",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "EbjPDint",
+      "report": "thr2023",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "KpZLC4A1",
+      "report": "thr2023",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "NWE6XA1b",
+      "report": "thr2023",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "QclyxhOR",
+      "report": "thr2023",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "a0h3jYaP",
+      "report": "thr2023",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "d1Lv4nim",
+      "report": "thr2023",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "haNNkOdW",
+      "report": "thr2023",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "v876cM0l",
+      "report": "thr2023",
+      "source": "CrowdStrike"
+    },
+    {
+      "qid": "wFT5it4V",
+      "report": "thr2023",
+      "source": "CrowdStrike"
+    }
+  ]
+}

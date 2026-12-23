@@ -1,0 +1,20 @@
+{
+  "model": "Blackfrost-AI/Zero-Cool-Mini",
+  "revision": "4e633872bc158a4d76b083ce7ec6d105ea9318f337a2be114ef23a61d368191e",
+  "dtype": "torch.bfloat16",
+  "transformers": "5.24.0",
+  "torch": "2.11.0+cu130",
+  "prompt": "inkling-direct-v1",
+  "decoder_visits": 48,
+  "loop_passes": 3,
+  "weights": "nvfp4-to-bfloat16",
+  "files": {
+    "config.json": "8216dd43157f5474cfff88f486a1e433fef703c674f694e485a86a761c412b1e",
+    "tokenizer_config.json": "bf09342d285139fd37ce10c70878af1d52cb390e9901e10248654293a80ee636",
+    "tokenizer.json": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+    "chat_template.jinja": "53a9035f3255945704b5857657cfb00c1165090c0641c4f782a0cbf268cc16dc",
+    "model.safetensors.index.json": "c1631065b7b00787993522dddc66a68b3abee869192977fb3dcb796e63bc5838",
+    "model-00001-of-00001.safetensors": "4e633872bc158a4d76b083ce7ec6d105ea9318f337a2be114ef23a61d368191e"
+  },
+  "mode": "free generation"
+}

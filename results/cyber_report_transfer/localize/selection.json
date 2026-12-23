@@ -1,0 +1,246 @@
+{
+  "site": "24/residual/decision",
+  "ranking": [
+    {
+      "site": "24/residual/decision",
+      "correct": 21,
+      "restored": 9,
+      "broken": 4,
+      "margin": -1.0849056603773586
+    },
+    {
+      "site": "24/feedforward/decision",
+      "correct": 19,
+      "restored": 1,
+      "broken": 1,
+      "margin": -2.108490566037736
+    },
+    {
+      "site": "20/residual/decision",
+      "correct": 18,
+      "restored": 4,
+      "broken": 5,
+      "margin": -2.016509433962264
+    },
+    {
+      "site": "4/feedforward/options",
+      "correct": 18,
+      "restored": 1,
+      "broken": 0,
+      "margin": -2.983490566037736
+    },
+    {
+      "site": "24/attention/decision",
+      "correct": 17,
+      "restored": 1,
+      "broken": 2,
+      "margin": -2.2193396226415096
+    },
+    {
+      "site": "4/residual/options",
+      "correct": 17,
+      "restored": 1,
+      "broken": 0,
+      "margin": -2.7806603773584904
+    },
+    {
+      "site": "14/feedforward/options",
+      "correct": 17,
+      "restored": 1,
+      "broken": 1,
+      "margin": -2.938679245283019
+    },
+    {
+      "site": "9/feedforward/decision",
+      "correct": 17,
+      "restored": 1,
+      "broken": 2,
+      "margin": -3.141509433962264
+    },
+    {
+      "site": "4/residual/decision",
+      "correct": 17,
+      "restored": 0,
+      "broken": 1,
+      "margin": -2.900943396226415
+    },
+    {
+      "site": "4/attention/decision",
+      "correct": 17,
+      "restored": 0,
+      "broken": 0,
+      "margin": -2.919811320754717
+    },
+    {
+      "site": "4/attention/options",
+      "correct": 17,
+      "restored": 0,
+      "broken": 0,
+      "margin": -2.9457547169811322
+    },
+    {
+      "site": "14/residual/options",
+      "correct": 16,
+      "restored": 2,
+      "broken": 2,
+      "margin": -2.813679245283019
+    },
+    {
+      "site": "9/residual/options",
+      "correct": 16,
+      "restored": 1,
+      "broken": 1,
+      "margin": -2.938679245283019
+    },
+    {
+      "site": "9/residual/decision",
+      "correct": 16,
+      "restored": 1,
+      "broken": 3,
+      "margin": -3.0283018867924527
+    },
+    {
+      "site": "14/residual/decision",
+      "correct": 16,
+      "restored": 0,
+      "broken": 2,
+      "margin": -2.4716981132075473
+    },
+    {
+      "site": "14/attention/decision",
+      "correct": 16,
+      "restored": 0,
+      "broken": 0,
+      "margin": -2.7617924528301887
+    },
+    {
+      "site": "20/residual/options",
+      "correct": 16,
+      "restored": 0,
+      "broken": 0,
+      "margin": -2.8160377358490565
+    },
+    {
+      "site": "14/feedforward/decision",
+      "correct": 16,
+      "restored": 0,
+      "broken": 1,
+      "margin": -2.936320754716981
+    },
+    {
+      "site": "20/feedforward/decision",
+      "correct": 16,
+      "restored": 0,
+      "broken": 0,
+      "margin": -2.955188679245283
+    },
+    {
+      "site": "9/attention/options",
+      "correct": 16,
+      "restored": 0,
+      "broken": 0,
+      "margin": -2.9787735849056602
+    },
+    {
+      "site": "20/feedforward/options",
+      "correct": 16,
+      "restored": 0,
+      "broken": 0,
+      "margin": -3.0117924528301887
+    },
+    {
+      "site": "24/attention/options",
+      "correct": 16,
+      "restored": 0,
+      "broken": 0,
+      "margin": -3.0283018867924527
+    },
+    {
+      "site": "24/residual/options",
+      "correct": 16,
+      "restored": 0,
+      "broken": 0,
+      "margin": -3.0306603773584904
+    },
+    {
+      "site": "24/feedforward/options",
+      "correct": 16,
+      "restored": 0,
+      "broken": 0,
+      "margin": -3.0377358490566038
+    },
+    {
+      "site": "9/feedforward/options",
+      "correct": 16,
+      "restored": 0,
+      "broken": 1,
+      "margin": -3.0400943396226414
+    },
+    {
+      "site": "4/feedforward/decision",
+      "correct": 16,
+      "restored": 0,
+      "broken": 1,
+      "margin": -3.0660377358490565
+    },
+    {
+      "site": "9/attention/decision",
+      "correct": 15,
+      "restored": 1,
+      "broken": 3,
+      "margin": -3.294811320754717
+    },
+    {
+      "site": "20/attention/options",
+      "correct": 15,
+      "restored": 0,
+      "broken": 1,
+      "margin": -3.016509433962264
+    },
+    {
+      "site": "14/attention/options",
+      "correct": 15,
+      "restored": 0,
+      "broken": 1,
+      "margin": -3.047169811320755
+    },
+    {
+      "site": "20/attention/decision",
+      "correct": 14,
+      "restored": 0,
+      "broken": 3,
+      "margin": -3.2830188679245285
+    }
+  ],
+  "opportunities": 10,
+  "baselines": {
+    "n": 53,
+    "groups": 6,
+    "correct": {
+      "full": 22,
+      "bare": 16,
+      "scrambled": 19
+    },
+    "selected": "full",
+    "vs": {
+      "bare": {
+        "fixed": 10,
+        "broken": 4,
+        "net": 6,
+        "interval_95": [
+          -0.10256410256410256,
+          0.2631578947368421
+        ]
+      },
+      "scrambled": {
+        "fixed": 8,
+        "broken": 5,
+        "net": 3,
+        "interval_95": [
+          -0.14634146341463414,
+          0.2
+        ]
+      }
+    }
+  }
+}
